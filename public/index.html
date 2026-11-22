@@ -1127,7 +1127,478 @@
 
   <section class="month-section" data-month="2026-11">
     <h3 class="month">November 2026</h3>
-<section class="day-section" id="today" data-date="2026-11-20">
+<section class="day-section" id="today" data-date="2026-11-22">
+  <h4 class="day">Sunday, November 22 <span class="day-date">&mdash; today's briefing</span></h4>
+  <div class="category-group" data-category="tools">
+    <h5 class="category-label">Tools</h5>
+<article class="entry"
+         data-id="2026-11-22-dots-plus-tier"
+         data-category="tools"
+         data-published="2026-11-20"
+         data-tags="openai,chatgpt,dots,agents,always-on,pricing">
+  <div class="head">
+    <h6 class="headline">OpenAI starts testing Dots, its always-on personal agents, with some $20 ChatGPT Plus users and turns them on for every Business Standard workspace</h6>
+    <span class="badge tools">Tools</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-20">Published November 20, 2026</time></p>
+  <p class="summary">Dots are OpenAI's proactive, always-on agents: you give one a standing job, it works without supervision across what OpenAI says are more than 4,000 connected apps, can take control of a connected PC, and you check progress by opening the Dot's own "computer" view. Until now they were a Pro-and-up feature. On November 19 OpenAI's Tibo Sottiaux said the company is starting to test Dots with a small number of ChatGPT Plus users, and Engadget reports they reached all ChatGPT Business Standard users the same day. There is no new price; Plus stays at $20 a month. On Pro and Business Premium, Dot chats do not count toward normal usage limits unless they involve complex tasks, and OpenAI has not said whether Plus or Business Standard get that treatment, or whether Plus access will become permanent. Dots now run on GPT-6.1 Terra as well as GPT-6 Astra, and the same update added iOS widgets, Shortcuts, iMessage and RCS delivery, and replies from notifications.</p>
+  <p class="why"><strong>Why this matters for you:</strong> A persistent agent that acts on a user's behalf is moving from a $200 enthusiast feature to the mainstream tier, which means the "agent as user" of your {focus} product stops being an edge case in your personas. The more interesting shift is the interaction model: Dots are managed, not chatted with, and almost no product has a good pattern for supervising something that works while you are away.</p>
+  <p class="source"><a href="https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/" target="_blank" rel="noopener">Source — Engadget</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">Designing a {focus} flow now means designing for two sessions at once: the human's and the Dot's, which arrives via connectors or a controlled PC, never sees your onboarding, and reports back in its own UI rather than yours.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's journey maps assume a person initiates every task; a standing agent initiates on a schedule, so the "trigger" column of every map your team owns needs a second row before the next planning cycle.</p>
+      <p class="impact-variant" data-variant="strategist">When supervision UI (what did my agent do, what is it about to do, how do I stop it) becomes a baseline expectation at $20 a month, every {domain} product that offers automation will be judged against OpenAI's version of that pattern.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">A handful of ICs on Pro plans have been running Dots against their own products for weeks and are mostly documenting where the agent silently fails; almost none have shipped UI that acknowledges an agent is present.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are treating always-on agents as a research question rather than a roadmap item, and the common move is a single diary study of three or four power users who already delegate to a Dot.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are watching the Plus test as a pricing signal: if OpenAI can afford always-on agents at $20, the "automation tier" many SaaS products planned to charge extra for just lost its anchor.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="new-way-of-thinking">New way of thinking</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">The unit of design shifts from a task a person completes to a job a person delegates and audits; screens still matter, but the thing you are designing is the delegation contract.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams built to ship features for human sessions have no ritual for "what does the agent do with this", and bolting one on is a reorganisation of review, not a checklist item.</p>
+      <p class="impact-variant" data-variant="strategist">Once a mainstream consumer tier includes an agent that works unattended, the question for every {domain} org changes from "should we add AI" to "who supervises the AI our users already bring".</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Progress reporting, interruption and undo become first-class features of any {focus} task an agent might run, because the human is no longer watching while it happens.</p>
+      <p class="impact-variant" data-variant="design-lead">Your definition of done needs a line for agent-initiated use: can a Dot complete this, does it get a sane error when it cannot, and does the human get a readable record afterwards.</p>
+      <p class="impact-variant" data-variant="strategist">Usage metrics will start to blend human and agent sessions, and a product strategy that cannot tell them apart will optimise for the wrong one.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="judgement,craft" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Pick one recurring {focus} task in a {domain} product you know well and write the Dot brief a user would realistically give it in two sentences. Then sketch, in words or a quick wireframe, the single "what my agent did" screen that user would open the next morning: what it did, what it skipped, what needs a decision. Finish with a 150-word critique of your own screen: where would a user be misled about what the agent actually did? The critique is the artefact.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Judgement</span>
+      <span class="skill-chip">Craft</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,systems-thinking" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Take your team's primary {domain} journey map and add a second row under every trigger: "initiated by a standing agent on the user's behalf". For each step, mark whether the current design works, breaks, or is simply undefined for that row. Write a half-page summary of the undefined steps and propose which two the team tackles first, with a reason for each.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,differentiation" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo answering: if always-on agents are a baseline feature of a $20 consumer subscription by mid-2027, what happens to the premium automation tier in your {domain} product? Name three things that become commodity, one thing a designer with taste still contributes to the supervision experience, and recommend whether to reprice, repackage or double down.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Differentiation</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="industry">
+    <h5 class="category-label">Industry</h5>
+<article class="entry"
+         data-id="2026-11-22-signal-blocks-os-agents"
+         data-category="industry"
+         data-published="2026-11-20"
+         data-tags="signal,privacy,siri,gemini,agents,platforms">
+  <div class="head">
+    <h6 class="headline">Signal blocks Siri AI and Gemini from reading its screens on iOS 27 and Android, calls OS-level agents "an existential threat", and asks Apple and Google for a documented opt-out any app can use</h6>
+    <span class="badge industry">Industry</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-20">Published November 20, 2026</time></p>
+  <p class="summary">In a November 20 post, Signal president Meredith Whittaker said the app now restricts the AI agents built into mobile operating systems from capturing Signal content. On iOS 27 Signal prevents screenshots inside the app via a "Block Siri AI" setting; on Android, when Signal detects an assistant trying to read its screen it turns on its existing Screen security setting. Users who want screenshots can turn the protection off. macOS is not covered because Signal cannot reliably block screenshots there, so it tells macOS 27 users to add Signal to the Excluded Apps list under Siri. The post names Apple's Siri AI with Onscreen Awareness, Google's Gemini Intelligence and Meta's Muse, argues that open source and verified encryption no longer matter if the OS captures decrypted content, and notes that screenshot blocking does not stop other routes such as filesystem access. Signal is asking Apple, Google and Microsoft for an easy, documented way for any developer to opt out of AI data access across screen, filesystem, notifications and APIs, plus real technical documentation of how these agents read apps. It says it is talking to both companies and is "cautiously optimistic". Signal did the same against Microsoft Recall on Windows last year.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Two days ago the question was how to make your {focus} screens operable by platform agents; Signal has just made "refuse the agent" a legitimate product stance, which means your team will have to decide which of your surfaces an OS agent may read and defend that decision to users on both sides.</p>
+  <p class="source"><a href="https://signal.org/blog/protecting-your-privacy/" target="_blank" rel="noopener">Source — Signal blog</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">Every {focus} screen now has an "agent-readable" property you have to decide on, and the settings UI for that decision (Signal's is a single toggle) is a real design problem with trust at stake, not a developer flag.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team needs a classification pass over its screens: which are fine for Siri or Gemini to summarise, which carry third-party data the user did not consent to share, and who owns that call when PM and security disagree.</p>
+      <p class="impact-variant" data-variant="strategist">Agent access to your {domain} product is now a positioning choice with two credible poles, Signal's refusal and Walmart's gateway, and the org has to pick one on purpose rather than inherit the platform default.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Most ICs have not audited which of their screens Onscreen Awareness can read; the few at privacy-sensitive products are copying Signal's pattern directly and arguing with engineering about whether blocking screenshots breaks support flows.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads at health, finance and messaging products are using this post as the trigger to get a written agent-access policy from legal, because the design team cannot make these calls screen by screen without one.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are reading Signal's two asks of Apple and Google as the likely shape of a platform API, and sketching how their products would behave if a documented per-app opt-out shipped in iOS 28.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Agent access joins permissions, tracking and notifications as a consent surface you design; it changes the privacy checklist rather than what designing a screen means.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams already run privacy reviews; adding "OS agent readability" to that review reshapes an existing ritual, which is manageable if someone owns the policy.</p>
+      <p class="impact-variant" data-variant="strategist">The platform-sets-rules, apps-respond pattern is the mobile frame we already know; the reshape is that "respond" now includes refusing the platform's own agent, which is new within that frame.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Features that rely on screenshots (sharing, support, bug reports) now collide with privacy protection in the same setting, so you will be designing the trade-off, not just the toggle.</p>
+      <p class="impact-variant" data-variant="design-lead">Agent access decisions need to be made per surface, in writing, and revisited at each OS beta, which turns a one-time decision into a recurring item in your release ritual.</p>
+      <p class="impact-variant" data-variant="strategist">A product's stance on OS agents will show up in reviews and sales conversations within a year; deciding it late means the platform decided it for you.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="judgement,critique" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">List the ten most-visited screens in a {domain} product you work on and mark each one: should Siri AI or Gemini be allowed to read it, yes or no, with a one-line reason. Then design the single settings row that exposes your decision to users, including the microcopy for the off state. Write 150 words critiquing your own toggle: what does a user lose when they turn it on, and did your copy admit it?</p>
+    <div class="action-meta">
+      <span class="skill-chip">Judgement</span>
+      <span class="skill-chip">Critique</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="cross-functional,advocacy" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Send your security or privacy lead Signal's two asks of Apple and Google and one specific question: for our {domain} product, which screens would we exclude from OS agents today if the API existed? Run a 30-minute conversation on the answer and write up a one-page draft agent-access policy for your team, naming the surfaces, the owner of the decision, and the review cadence tied to OS betas.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Cross-functional</span>
+      <span class="skill-chip">Advocacy</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo placing your {domain} product on the spectrum between Signal (refuse OS agents) and Walmart (gated, approved agents). State the position, the user trust it buys, the distribution it costs, and what would make you move. Recommend one concrete action for the next quarter, such as a per-surface access policy or a public stance, and name who signs off.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+<article class="entry"
+         data-id="2026-11-22-openai-75-outage"
+         data-category="industry"
+         data-published="2026-11-21"
+         data-tags="openai,outage,reliability,chatgpt,api,resilience">
+  <div class="head">
+    <h6 class="headline">OpenAI's postmortem: a routine database maintenance took both read replicas down at once, and ChatGPT and the API hit a 75% failure rate for three and a half hours on November 21</h6>
+    <span class="badge industry">Industry</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-21">Published November 21, 2026</time></p>
+  <p class="summary">OpenAI's status page write-up says that between 1:48 and 5:21 PT on November 21, scheduled maintenance on a PostgresDB service used by its Primary API caused both read replicas to fail simultaneously, with replication lag "increasing unboundedly". Because the Primary API handles user authentication and service-to-service auth across the stack, the failure cascaded: errors peaked at 75% on both paid and free ChatGPT, and the API was affected. Attempts to revive the replicas and to bring up replacements in other regions failed; the fix was the provider standing up two new replicas in the same region. OpenAI has put a moratorium on similar maintenance "till further notice", cut connection churn, added a feature flag to shift query traffic away from replicas by percentage, and tested sending 100% of queries to the primary. Promised changes include a pre-maintenance review process, hot standby capacity during maintenance, automated recovery from replica lag and a wider redundancy review. This is the same week OpenAI pushed always-on Dots agents to the $20 tier.</p>
+  <p class="why"><strong>Why this matters for you:</strong> If your {focus} feature calls a frontier model, your product was 75% broken for three and a half hours and most teams found out from users. Designing the degraded state, what the product does when the model is gone, is now as much a part of the feature as the happy path, and almost nobody has designed it.</p>
+  <p class="source"><a href="https://status.openai.com/incidents/01JMYB602A6H2E04Y1497J434X/write-up" target="_blank" rel="noopener">Source — OpenAI status page</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">Every AI-backed {focus} flow you design needs a third state next to loading and success: the model is unavailable, here is what you can still do, and here is what happens to the work you started.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's spec template should require a fallback section for any feature that depends on an external model, and the review should ask whether the fallback was prototyped or just written down.</p>
+      <p class="impact-variant" data-variant="strategist">Dependency on a single model vendor is now a visible product risk, and the design org has a stake in the multi-vendor or local-model conversation because the fallback experience is what users actually see.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Most ICs who shipped AI features in the last year have a spinner and a generic error for this case; a few spent Saturday screenshotting what their own product looked like during the outage and are using that as the brief.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are asking engineering for the list of features that hard-depend on one vendor, usually for the first time, and discovering that nobody has the list.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are pairing this outage with the Dots rollout to argue that always-on agents make outages worse, since the user is not there to notice the agent stopped, and using it to push for a vendor redundancy budget.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Designing for failure is old craft; what changes is that the failing component is now the core of the feature rather than a sidecar, so the degraded state deserves the same fidelity as the main one.</p>
+      <p class="impact-variant" data-variant="design-lead">Resilience review becomes a design ritual, not just an engineering one, which reshapes what your team is accountable for without changing what the team is.</p>
+      <p class="impact-variant" data-variant="strategist">AI vendor reliability becomes a procurement and positioning input, which is a reshape of how the org buys and promises, inside the existing frame of platform dependency.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">A {focus} feature is not done when the model returns good output; it is done when the product behaves acceptably with the model returning nothing, and that case needs its own acceptance criteria.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams need a shared answer to "what is our product without the model", and writing that answer down usually reveals which AI features are decoration and which are load-bearing.</p>
+      <p class="impact-variant" data-variant="strategist">Reliability promises to customers now depend on a vendor whose own postmortem admits single-region dependence; strategy has to decide how much of that risk to absorb, pass on or engineer around.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="craft,judgement" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Take one AI-backed {focus} feature in a {domain} product you know and design its degraded state as a real screen, not an error toast: what the user can still do, what happened to their in-progress work, and when to try again. Then write a 150-word critique of the current live behaviour (open the product, imagine the model returns errors): what does it promise that it cannot keep?</p>
+    <div class="action-meta">
+      <span class="skill-chip">Craft</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="cross-functional,design-ops" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Ask your engineering lead for the list of {domain} features that hard-depend on a single model vendor. For each, run a five-minute pass with the team: does it have a designed degraded state, a generic error, or nothing? Write a one-page doc ranking them by user impact during a three-hour outage and add a "fallback state" row to your team's spec template.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Cross-functional</span>
+      <span class="skill-chip">Design ops</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,systems-thinking" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo on model-vendor concentration risk for your {domain} product: which revenue or workflows stop when one vendor is down, what a second vendor or a local model would cost in design and engineering effort, and what the degraded experience should promise customers. Recommend one of: accept the risk, add a fallback vendor, or move critical paths to a model you control.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+<article class="entry"
+         data-id="2026-11-22-walmart-agent-gateway"
+         data-category="industry"
+         data-published="2026-11-20"
+         data-tags="walmart,sparky,agents,commerce,permissions,retail">
+  <div class="head">
+    <h6 class="headline">Walmart says Sparky usage grew 129% and baskets 40%, and announces an Agent Gateway where customers assign profiles, permissions and spending limits to approved third-party shopping agents</h6>
+    <span class="badge industry">Industry</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-20">Published November 20, 2026</time></p>
+  <p class="summary">On Walmart's Q3 FY2027 earnings call on November 19, CEO John Furner said US usage of Sparky, Walmart's own shopping agent, grew 129% year on year and that baskets expand 40% when customers use it; Sparky added voice and image shopping, Spanish and French, and launched in Mexico, Canada and Sam's Club. Walmart gave no customer counts or revenue attribution. Furner also announced the Walmart Agent Gateway, which "gives approved agents a better way to interact with us" under published agentic terms, with customer data staying inside Walmart. The customer-facing part is the notable bit: by assigning profiles to agents, customers will be able to set permissions and spending limits per agent, see agent purchases separately from their own, and revoke an agent's access at any time. No timeline was given for agent profiles and no approved agents were named. It lands in the same fortnight as United blocking third-party agents outright and five US banks making customers liable for whatever an agent does with their account.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Walmart has sketched the consumer UI for agent delegation that nobody else has shipped: a per-agent profile with a budget, a permission set, a separate purchase history and a kill switch. If your {domain} product will be operated by agents, this is the pattern users will expect, and you can design yours before Walmart's ships.</p>
+  <p class="source"><a href="https://aimmediahouse.com/retail/walmarts-ai-agent-use-just-doubled-now-it-wants-to-control-everyone-elses" target="_blank" rel="noopener">Source — AIM Media House</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">"Agent profile" is a new object in your information architecture, with permissions, a budget, a separate activity log and a revoke action, and designing it well for {focus} is a concrete brief you can start on Monday.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's account and settings surfaces were designed for one human; adding delegated identities with scoped permissions touches onboarding, notifications, history and support, so it needs a cross-surface owner.</p>
+      <p class="impact-variant" data-variant="strategist">Walmart is choosing gated openness over United's refusal and the banks' liability shift, which gives you three live reference points for where to position agent access in {domain}.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">ICs at commerce products are borrowing the per-agent spending-limit idea straight from this announcement and from ChatGPT Wallet, and discovering their permission models have no concept of a non-human principal.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are mostly waiting to see Walmart's actual profile UI before committing a sprint, but a few are running a two-hour workshop on "what would our agent profile contain" to get ahead of PM.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are reading Sparky's 129% growth alongside Uber's four agent-booked rides and Shopify's 3.3x agent-attributed orders, and concluding that first-party agents are winning while third-party access is still being negotiated.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Permissions, budgets and activity logs are things designers already make; applying them to a delegated agent reshapes the account area without changing what account design is.</p>
+      <p class="impact-variant" data-variant="design-lead">Delegated identity becomes a standard module your team maintains, like auth or notifications, which reshapes the backlog rather than the team's purpose.</p>
+      <p class="impact-variant" data-variant="strategist">Gateways for approved agents are the API-partnership model retailers already run, now surfaced to consumers; the frame is familiar even if the consumer-facing controls are new.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Every action in a {focus} flow now has an implicit question, "may an agent do this within its limits", and the answer has to be encoded somewhere a user can see and change.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams need to decide whether agent profiles are a settings feature, a trust feature or a growth feature, because the answer determines who owns the roadmap for them.</p>
+      <p class="impact-variant" data-variant="strategist">Agent access is becoming a negotiated channel with terms, approvals and limits rather than an open API, which means business development and design have to agree on the rules together.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="craft,judgement" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Design the agent-profile screen for a {domain} product: name, permissions it may use for {focus}, a monthly limit, its own activity history and a revoke control. Then write a 150-word critique: which permission would a reasonable user grant without understanding its consequences, and how would your design stop that? The critique is the artefact.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Craft</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="systems-thinking,cross-functional" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Map every surface in your {domain} product that an agent profile would touch: onboarding, settings, notifications, history, support, billing. For each, write one line on what changes when the actor is an agent with a budget rather than the account holder. Share the map with your PM and engineering lead with a single question: who owns delegated identity on our team?</p>
+    <div class="action-meta">
+      <span class="skill-chip">Systems thinking</span>
+      <span class="skill-chip">Cross-functional</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo comparing three live stances on third-party agents, United (block), the banks (customer liable) and Walmart (gated with customer-set limits), and recommend which your {domain} product should adopt in 2027. Name the trade-offs in distribution, liability and trust, and propose the first release that would make the stance visible to customers.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="coding-agents">
+    <h5 class="category-label">Coding agents</h5>
+<article class="entry"
+         data-id="2026-11-22-claude-code-easel-30-day-loops"
+         data-category="coding-agents"
+         data-published="2026-11-20"
+         data-tags="anthropic,claude-code,charts,scheduled-tasks,design-sync,agents">
+  <div class="head">
+    <h6 class="headline">Claude Code 2.1.330 adds Easel, a built-in mod that draws charts on request and under MCP metrics results, and lets scheduled tasks and /loop run for 30 days instead of 7</h6>
+    <span class="badge coding-agents">Coding agents</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-20">Published November 20, 2026</time></p>
+  <p class="summary">Anthropic's November 20 release of Claude Code 2.1.330 ships Easel, a built-in mod that renders charts when asked and automatically beneath MCP tool results that return metrics, on Pro, Max and (where available) Team and Enterprise plans on macOS and Linux; automatic charts can be turned off in /config. Recurring scheduled tasks and /loop now run for up to 30 days while their session stays alive, up from 7, and say when they will end; tasks created before this release still stop at 7 days. The release also fixes /design-sync deleting a file it had just uploaded when Claude Design renamed it, restricts /design-sync's fallback Storybook build to a Storybook installed in the project, fixes Mermaid diagrams in HTML artifacts losing line breaks, makes rm against root, home or the working folder ask for approval, and adds sign-in through the Enterprise Admin Console so organisation settings apply after login. Visual Studio Code users get /workflows (an agent map), /fork and several session-management settings. The notes are Anthropic's own; no independent testing of Easel's chart quality exists yet.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Your coding agent now draws its own data visualisations by default and runs unattended jobs for a month, which means more of the "quick chart in the PR" and "weekly report" work that used to land on a designer or analyst is going to be generated without one. The {focus} question is whether the charts it draws are the ones you would have drawn.</p>
+  <p class="source"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.330" target="_blank" rel="noopener">Source — Claude Code releases on GitHub</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">Charts that appear automatically under metrics results are a dataviz default you did not choose; your hands-on job shifts to critiquing and correcting the agent's chart choices for {focus} data rather than making the first draft.</p>
+      <p class="impact-variant" data-variant="design-lead">A 30-day /loop means a teammate can leave a design-sync, a11y check or token-drift audit running for a month; your team's process needs a register of what is running and who reads the output.</p>
+      <p class="impact-variant" data-variant="strategist">Month-long autonomous jobs inside the coding tool blur the line between tooling and operations, and the org needs a view of what agents are doing to the codebase and design system while nobody is looking.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Designers already in Claude Code are mostly using it for prototypes and /design-sync; the charts feature is a day old and the early reaction is to compare what Easel draws against the team's dataviz guidelines and find the defaults generic.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads with Max or Team plans are experimenting with a scheduled weekly task that audits the component library against Figma, which the 7-day limit previously made awkward.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are noting that chart generation is now a free default in a developer tool, which erodes the case for a separate BI or dataviz tool budget at small companies.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Dataviz was already shifting from drawing to deciding; a default chart under every metric makes the deciding part the whole job, which reshapes the craft without replacing it.</p>
+      <p class="impact-variant" data-variant="design-lead">Running long-lived agent tasks is an ops habit layered on top of design work, and teams that adopt it change how they schedule work rather than what they produce.</p>
+      <p class="impact-variant" data-variant="strategist">A developer tool absorbing adjacent functions (charts, scheduled jobs) is the usual platform consolidation pattern, not a new frame.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">If the agent can chart any metric on demand, the discipline moves to choosing which {focus} metrics deserve a chart at all, and saying no to the rest.</p>
+      <p class="impact-variant" data-variant="design-lead">Scheduled agent audits make it cheap to monitor design quality continuously, so the team's definition of "the design system is healthy" should become something a task can check and report.</p>
+      <p class="impact-variant" data-variant="strategist">Continuous, agent-run monitoring of design and code health means product quality becomes a dashboard the org can read, which changes how design argues for investment.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="critique,craft" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Take a small {domain} dataset you know (ten to twenty rows of {focus} metrics is enough) and ask any coding agent to chart it with no further guidance. Then write a 200-word critique against your team's dataviz principles: chart type, colour, axis choices, what it emphasised and what it hid. Finish with the one-sentence instruction you would add to the project's CLAUDE.md so the next chart is right by default.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Critique</span>
+      <span class="skill-chip">Craft</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="agent-orchestration,design-ops" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write the brief for one recurring agent task your team would actually run for 30 days against your {domain} codebase, such as a weekly token-drift report between Figma and code or an a11y sweep of new components. Specify what it checks, where the output lands, who reads it and what counts as a failure that pages a human. Review the brief with one engineer and record their objections.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Agent orchestration</span>
+      <span class="skill-chip">Design ops</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="differentiation,strategy" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Write a one-page memo on what it means for your {domain} org that chart generation is now a free default in a developer tool. List three dataviz tasks that just became commodity, one thing a designer with taste still contributes to how the org reads its numbers, and recommend whether the design team should own the agent's charting defaults or leave them to engineering.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Differentiation</span>
+      <span class="skill-chip">Strategy</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="models">
+    <h5 class="category-label">Models</h5>
+<article class="entry"
+         data-id="2026-11-22-inkling-2-mini"
+         data-category="models"
+         data-published="2026-11-20"
+         data-tags="thinking-machines,inkling,open-weights,local,agentic-coding,laptop">
+  <div class="head">
+    <h6 class="headline">Thinking Machines releases Inkling 2 Mini, a 26.4B open-weights agentic coding model with a ~20GB footprint that it demoed running offline on a MacBook Pro</h6>
+    <span class="badge models">Models</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-20">Published November 20, 2026</time></p>
+  <p class="summary">Thinking Machines Lab released Inkling 2 Mini on November 20 with open weights on Hugging Face and hosted inference on its Tinker platform. It is a 26.4B-parameter mixture-of-experts model that loops its two middle blocks three times per token (the page gives both 3.4B and 5.4B as the active-parameter figure, which it does not reconcile), stored mostly in NVFP4 for a footprint of roughly 20GB; the company demoed it in airplane mode on an M5 Pro MacBook Pro with 48GB and lists Ollama on 32GB Macs, DGX Spark and the usual GGUF, vLLM and SGLang routes. The vendor-reported numbers lead on agentic coding and tool use: 48.2% on DeepSWE v1.1 (claimed best among open models under 100B), 79.2% on SWE-bench Verified, 82.7% on MCP Atlas and 79.0% on BrowseComp, while it trails Qwen3.8-27B on Terminal-Bench 2.1, MMMU Pro and instruction following (MultiChallenge 50.0%, ComplexConstraints 33.4%). The license is not stated on the announcement page. All benchmarks are self-reported and the page itself notes evaluation setups vary across vendors.</p>
+  <p class="why"><strong>Why this matters for you:</strong> A credible agentic coding model that runs on the laptop you already have, with no API, no account and no vendor outage, changes who can prototype {focus} ideas and where confidential design work can happen. The gaps it admits (instruction following, complex constraints) are exactly the places a designer's spec has to do more work.</p>
+  <p class="source"><a href="https://thinkingmachines.ai/news/inkling-2-mini/" target="_blank" rel="noopener">Source — Thinking Machines Lab</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">You can now run a competent coding agent against unreleased {focus} work on a plane or in a client's locked-down office, which removes the "I cannot paste this into a cloud model" excuse for not prototyping in code.</p>
+      <p class="impact-variant" data-variant="design-lead">Local models let your team prototype against confidential designs without a procurement conversation, but the weaker instruction following means your team's prompts and specs have to be tighter than they are for frontier models.</p>
+      <p class="impact-variant" data-variant="strategist">An open model that handles long-horizon agent work on consumer hardware is a bargaining chip against API vendor pricing and a fallback for the outage problem OpenAI demonstrated the next day.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">A small number of designers run local models for sensitive prototyping already, mostly Qwen3.8; the first reports on Inkling 2 Mini are that it is fast on a 48GB Mac and noticeably worse than a frontier model at following detailed design specs.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads at regulated companies are the ones paying attention, since a laptop model is the only route to agentic prototyping where the cloud is banned, and they are asking IT to approve a specific weights file rather than a vendor.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are treating the sub-30B open-model race (Qwen3.8-27B, Inkling 2 Mini) as the price floor for agentic coding and recalculating what the frontier premium buys.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Local agentic coding makes prototyping in code available in more places, which widens where the craft happens without changing what a prototype is for.</p>
+      <p class="impact-variant" data-variant="design-lead">A team that can run agents offline changes its tooling policy, not its practice; the reshape is in access, not in method.</p>
+      <p class="impact-variant" data-variant="strategist">Open models closing on frontier capability at a fraction of the cost is the pattern every software category has followed, and it reshapes vendor leverage inside a frame we know.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">When the model is weaker at constraints, the spec carries more of the design intent; writing a {focus} brief a 26B model can execute is a useful forcing function for clarity.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams can now choose a model per task (local for sensitive, frontier for hard), and that choice belongs in the team's working agreements rather than in each person's head.</p>
+      <p class="impact-variant" data-variant="strategist">Products that embed a model can consider shipping one that runs on the customer's device, which changes the cost structure, the privacy story and the outage exposure at once.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="craft,critique" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a {focus} component spec of no more than 200 words that a small local model should be able to implement without follow-up questions: states, constraints, accessibility, what it must not do. If you have a 32GB-plus Mac, run it through Inkling 2 Mini or Qwen3.8 and record where it ignored a constraint; if not, hand the spec to a colleague and ask them to list every ambiguity. Rewrite the spec once. The before-and-after is the artefact.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Craft</span>
+      <span class="skill-chip">Critique</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,judgement" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Draft a one-page working agreement for your team on which model handles which {domain} work: what must stay local (unreleased designs, customer data, partner material), what may go to a frontier API, and who decides edge cases. Include the hardware your team actually has and whether a 20GB model fits on it. Circulate it and collect objections in writing.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo on whether your {domain} product's AI features could run on a customer-controlled model instead of a vendor API within a year. Weigh capability gaps (use Inkling 2 Mini's own admitted weaknesses as the reference), privacy and procurement advantages, outage exposure and support cost. Recommend a position and the single pilot that would test it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+</section>
+<section class="day-section" data-date="2026-11-20">
   <h4 class="day">Friday, November 20 <span class="day-date">&mdash; today's briefing</span></h4>
   <div class="category-group" data-category="pm-tools">
     <h5 class="category-label">PM tools</h5>
