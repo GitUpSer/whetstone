@@ -1125,9 +1125,487 @@
 <section class="year-section" data-year="2026">
   <h2 class="year">2026</h2>
 
+  <section class="month-section" data-month="2026-12">
+    <h3 class="month">December 2026</h3>
+<section class="day-section" id="today" data-date="2026-12-01">
+  <h4 class="day">Tuesday, December 1 <span class="day-date">&mdash; today's briefing</span></h4>
+  <div class="category-group" data-category="coding-agents">
+    <h5 class="category-label">Coding agents</h5>
+<article class="entry"
+         data-id="2026-12-01-cursor-becomes-grok-build"
+         data-category="coding-agents"
+         data-published="2026-11-30"
+         data-tags="cursor,grok-build,spacexsi,coding-agents,ide,rebrand">
+  <div class="head">
+    <h6 class="headline">Cursor is now Grok Build: SpaceXSI retires the brand it paid $60 billion for in August, folds the IDE into the Grok Build desktop app and tells Slack and GitHub teams to switch by December 7</h6>
+    <span class="badge coding-agents">Coding agents</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-30">Published November 30, 2026</time></p>
+  <p class="summary">On November 30 SpaceXSI announced that Cursor, the AI editor it acquired for a reported $60 billion in August, becomes the Grok Build desktop app; the existing Grok Build terminal tool becomes its companion, running on Cursor's agent harness with Anthropic and Google models alongside Grok. The company says the Agents Window was rebuilt from scratch to load faster and use less memory, and adds multiplayer projects, hosted apps and computer use on local machines or cloud VMs. Teams using Cursor inside Slack or GitHub are told to move to Build from December 7. Pricing, whether Grok models become the default, and what happens to individual Cursor accounts are not stated; the performance claims come from the announcement and have not been independently tested.</p>
+  <p class="why"><strong>Why this matters for you:</strong> The editor most product teams standardised on this year has just changed owner, name and model mix in one move, and the collaboration surfaces you may have designed against (Slack and GitHub agent runs) have a hard migration date. If your {focus} workflow leaned on Cursor's Agents Window conventions, you now have to re-check which of them survived the rebuild.</p>
+  <p class="source"><a href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/" target="_blank" rel="noopener">Source &mdash; The Decoder</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">If you prototype {focus} flows by running agents from Cursor, your muscle memory for the Agents Window, Automations and the review mode is now attached to a rebuilt app you have not used yet, so budget a week of slower output while you relearn it.</p>
+      <p class="impact-variant" data-variant="design-lead">Any team playbook that says "open it in Cursor" has a December 7 expiry for the Slack and GitHub integrations, and the design-to-code handoff you documented around those integrations needs a re-test before the date, not after.</p>
+      <p class="impact-variant" data-variant="strategist">The tool that defined the "agentic IDE" category in {domain} is now a SpaceXSI product with a satellite roadmap, which changes the vendor-risk conversation from "will Cursor survive" to "will Cursor's priorities stay aligned with ours".</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">ICs who use Cursor for prototyping are mostly carrying on as usual and waiting for the forced update; a minority are exporting their rules files and agent templates now so they can move to Claude Code or Codex if the rebuilt app disappoints.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are quietly counting how many team workflows depend on the Slack and GitHub Cursor integrations, and most are finding more than they expected because those were the ones non-engineers could trigger.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are reading the rebrand as consolidation: three of the top agentic editors are now owned by frontier labs or their affiliates, so the realistic choice set for a {domain} org is narrowing to which lab's ecosystem you join.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">The work of directing an agent inside an editor does not change in kind; what changes is that the default model, the memory model and the collaboration surfaces are now set by a different owner, so your prompts and rules files will drift.</p>
+      <p class="impact-variant" data-variant="design-lead">Rebrands after acquisitions usually mean a year of feature churn, so the practical trend for teams is to keep agent workflows portable across editors rather than optimised for one.</p>
+      <p class="impact-variant" data-variant="strategist">This is the IDE layer being absorbed into model-lab ecosystems, the same way browsers were absorbed into platform companies: the craft continues inside a frame whose owner has other priorities.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Multiplayer projects and hosted apps in the same tool mean a prototype you build for {focus} can be shared as a running app with the agent still attached, which changes what "show, don't tell" looks like in a design review.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's prototyping stack is now also a hosting and computer-use stack, and the question of who is allowed to let an agent operate a real browser on a real machine needs an answer before someone does it to demo a feature.</p>
+      <p class="impact-variant" data-variant="strategist">When the editor, the hosting and the models come from one vendor, the switching cost of your product's build pipeline rises sharply, and that lock-in belongs in the 2027 tooling budget as a line item with a named owner.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="tool-mastery,critique" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Export your Cursor rules files, agent templates and any Automations you rely on for {focus} work into a plain folder. Then run the same small prototyping task (one {domain} screen with real data) in a second agentic editor you do not normally use, with the same rules. Write a 200-word critique of what transferred cleanly, what silently depended on Cursor-specific behaviour, and which of your own habits were actually the tool's habits.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Tool mastery</span>
+      <span class="skill-chip">Critique</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,systems-thinking" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Map every team workflow that touches Cursor through Slack or GitHub, including the ones designers trigger without opening the editor. For each, note who owns it, what breaks on December 7 if nobody acts, and whether it should be rebuilt in Grok Build, moved to another agent, or dropped. Turn the map into a one-page migration plan with names and dates and share it with your engineering counterpart before the deadline.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo that treats the agentic editor as a platform decision rather than a tool preference. Compare three ecosystems for your {domain} org (Grok Build, Claude Code, Codex) on model portability, hosting lock-in, data handling and the likelihood the owner's priorities diverge from yours within two years. End with a recommendation and the single condition that would make you reverse it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="pm-tools">
+    <h5 class="category-label">PM tools</h5>
+<article class="entry"
+         data-id="2026-12-01-aws-quick-docs-agents"
+         data-category="pm-tools"
+         data-published="2026-11-30"
+         data-tags="aws,quick,documents,agents,office,collaboration">
+  <div class="head">
+    <h6 class="headline">AWS puts agents inside the document: Quick Docs previews in December with Sheets and Slides in January, agents get their own cursor and propose edits you accept or reject, bundled into the $20 and $40 Quick plans</h6>
+    <span class="badge pm-tools">PM tools</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-30">Published November 30, 2026</time></p>
+  <p class="summary">Amazon announced on November 30 that AWS Quick, its work assistant, is adding Quick Docs, Quick Sheets and Quick Slides. The pitch is not another office suite but a document surface where agents work alongside people: an agent appears with its own cursor, makes suggested edits inline, and the human accepts or rejects them, the same interaction model as a collaborator's tracked changes. Quick Docs enters preview in December 2026; Sheets and Slides follow in January 2027. The apps are included in the existing $20 and $40 per-user monthly plans, import and export Word, Excel and PowerPoint, and ship with industry agents, a voice mode and an integration with the Kiro coding agent. Amazon's framing is that people will rarely open traditional office software and agents will create and maintain most documents; that is a bet, not data, and the underlying models are not named.</p>
+  <p class="why"><strong>Why this matters for you:</strong> The "agent as a visible co-editor with a cursor" pattern is now shipping from a major vendor into the most common artefact in product work, the spec document, and it is the pattern your {focus} product's own agent features will be compared to. It also makes the accept-or-reject review loop, not chat, the default way a PM interacts with an agent.</p>
+  <p class="source"><a href="https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/" target="_blank" rel="noopener">Source &mdash; The Decoder</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">If you are designing any {focus} feature where an agent changes content a person owns, the reference interaction just became "agent cursor plus inline suggestion plus accept or reject", and you will need a reason to deviate from it.</p>
+      <p class="impact-variant" data-variant="design-lead">The specs, PRDs and research summaries your team reads are about to be partly agent-authored and agent-maintained, so your review ritual needs a way to see which sentences a person actually decided on.</p>
+      <p class="impact-variant" data-variant="strategist">Amazon is attacking the Copilot, ChatGPT Work and Claude Cowork layer rather than Office or Workspace, which means the document itself is becoming the agent's workspace in {domain} and your product's integration point may need to be the file, not the chat.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Designers already writing specs with Claude or ChatGPT paste the output into a doc and edit; the agent-with-a-cursor model collapses that into one surface, and the few ICs with early access to similar tools report it is faster but harder to know what they personally authored.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are not adopting Quick yet (it is AWS-shaped and preview-only), but several are already asking their PM partners to mark agent-drafted sections in specs, because critique of a paragraph nobody wrote lands differently.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are tracking who owns the document layer in their org (Microsoft, Google, Notion, now AWS) because that is where agent context will accumulate, and the vendor with the documents will own the agent memory.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="new-way-of-thinking">New way of thinking</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">The document stops being an artefact you produce and becomes a shared workspace an agent keeps current, so the IC skill shifts from writing the spec to deciding what the spec is allowed to say.</p>
+      <p class="impact-variant" data-variant="design-lead">If agents maintain most documents, "is the doc up to date" stops being a team hygiene problem and "did a human sign off on this version" becomes the new one, which reframes what a lead reviews.</p>
+      <p class="impact-variant" data-variant="strategist">Amazon's bet, if it lands, means the unit of knowledge work is no longer the document but the standing instruction that generates it, and org design around documents (owners, reviewers, approvals) is the wrong frame.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">A spec that an agent maintains can be wired to the prototype that an agent builds, so the gap between "what we said" and "what we shipped" in {focus} work becomes something you can diff rather than argue about.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's definition of done for a spec should now include "which parts are human-decided and which are agent-maintained", or your PMs will ship decisions nobody made.</p>
+      <p class="impact-variant" data-variant="strategist">Product planning in {domain} will increasingly happen in documents agents can read and act on, so the quality of your strategy writing becomes a direct input to agent behaviour, not just to human alignment.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="critique,craft" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Sketch the agent-as-co-editor interaction for a {focus} surface in your {domain} product: the agent's cursor, its inline suggestion, the accept and reject affordances, and what happens when two agents suggest conflicting edits. Then write a 150-word critique of Amazon's version as described: what the tracked-changes metaphor gets right about trust, and where it breaks when the "collaborator" can rewrite the whole document in a second.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Critique</span>
+      <span class="skill-chip">Craft</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,cross-functional" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Take the most recent {focus} spec your team worked from and mark every paragraph as human-decided, agent-drafted-then-reviewed, or unknown. Share the marked-up doc with the PM who owns it and ask one question: which of the "unknown" paragraphs drove a build decision? Use the answer to write a two-line rule for how your team labels agent-authored content in specs from now on.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Cross-functional</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,differentiation" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo on where your {domain} product should sit if the document becomes the agent's workspace. List three things Quick-style agent documents make commodity (drafting, formatting, keeping status current), then name the one contribution to a document only your product or your team can make. Recommend whether to integrate into the file layer, the chat layer, or neither, with the trade-off stated.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Differentiation</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="industry">
+    <h5 class="category-label">Industry</h5>
+<article class="entry"
+         data-id="2026-12-01-anthropic-pace-the-frontier"
+         data-category="industry"
+         data-published="2026-11-30"
+         data-tags="anthropic,amodei,frontier,safety,regulation,model-delay">
+  <div class="head">
+    <h6 class="headline">Anthropic delays pretraining of its next frontier model by at least six weeks, and Amodei publishes five principles for frontier-AI law including a 60&ndash;90 day waiting period before a new model can be used to build its successor</h6>
+    <span class="badge industry">Industry</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-30">Published November 30, 2026</time></p>
+  <p class="summary">On November 30 Dario Amodei said Anthropic has pushed back pretraining of its next-generation model by at least six weeks, from November to January, to improve weight security and alignment, with the pause extendable if progress is not satisfactory. He says it was proactive rather than triggered by an incident. Fortune reports dozens of technical staff have moved to safety work with over 100 more being moved, and Anthropic's shares rose roughly 7% at the open after its Nasdaq debut earlier in November. In "We Must Pace the Frontier, Part 2" Amodei proposes five legislative principles: risk assessments that cover training and internal deployment, mandatory government or licensed third-party testing with power to block releases, embedded evaluators with near-employee access, a 60&ndash;90 day waiting period before a significantly more capable model can be used to improve future frontier models, and an agency that sets capability thresholds and can block training above them. Anthropic says it already holds each new model for 14 days before using it in capabilities research. Critics, including former staff and a Center for AI Safety coalition, say the company's lobbying and departures undercut its safety positioning; the essay is the company's own account.</p>
+  <p class="why"><strong>Why this matters for you:</strong> The cadence of model releases has been the clock your {focus} roadmap runs on, and the lab you most likely build on has just said it will deliberately slow that clock and wants everyone else forced to. If the waiting-period idea becomes law, "ship when the next model lands" stops being a planning strategy.</p>
+  <p class="source"><a href="https://fortune.com/2026/11/30/anthropic-delays-next-ai-model-safety-shares-rise-dario-amodei/" target="_blank" rel="noopener">Source &mdash; Fortune</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">A six-week delay is nothing to your day-to-day, but the habit of designing {focus} features for "the model after next" and letting capability catch up to the design just got riskier, because the catch-up date is now explicitly uncertain.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's model-upgrade rituals (re-running evals, re-tuning prompts, re-checking generated UI) have been reactive to lab schedules; a lab that pre-announces pauses lets you plan those rituals instead of absorbing them.</p>
+      <p class="impact-variant" data-variant="strategist">If regulators adopt testing gates and waiting periods, model capability arrives in slower, more predictable steps, which favours {domain} orgs that compound on current models over those betting on the next jump.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Most ICs shrugged; the ones who noticed are the ones whose Q1 {focus} work assumed a January model drop, and they are quietly checking whether current models already do what they need.</p>
+      <p class="impact-variant" data-variant="design-lead">A few leads are using the announcement to argue for a "current model only" rule in planning: no feature on the roadmap may depend on a capability that does not exist today.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are watching whether OpenAI and Google match the pause or exploit it; the market reaction (shares up) suggests investors read it as discipline, and strategists are updating their view of how much a safety posture costs a lab commercially.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="new-way-of-thinking">New way of thinking</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">For three years the frame was "capability arrives faster than you can design for it"; a lab deliberately pacing itself, and asking for law to make that mandatory, says the frame is wrong and the craft should assume steadier ground.</p>
+      <p class="impact-variant" data-variant="design-lead">Team planning built around release-chasing is the wrong frame if release cadence becomes a regulated variable; the new frame is planning around what you can verify today.</p>
+      <p class="impact-variant" data-variant="strategist">Whether or not the principles become law, a top-three lab arguing for externally enforced speed limits reframes the competitive landscape from a race to a regulated industry, and strategy for regulated industries looks different.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Product bets on {focus} that only work with a model you have not seen are speculative design, and this is the moment to label them as such in your own backlog.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team can now reasonably ask vendors "what is your release pacing policy" the way it asks about uptime, and the answer belongs in the vendor comparison.</p>
+      <p class="impact-variant" data-variant="strategist">If frontier access becomes gated and paced, the durable advantage in {domain} shifts from model access to proprietary data, workflow depth and distribution, which is where product strategy should already have been pointing.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="judgement,divergent-thinking" data-time="30">
+    <h6 class="action-title">Try this — 30 min</h6>
+    <p class="action-text">List every {focus} feature in your current backlog that implicitly assumes a model better than the one you have today. For each, write one sentence on what it would take to ship it on the current model with a worse experience, and one on whether that worse version is still worth building. Pick the one you would ship now and write the design decision in 100 words.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Judgement</span>
+      <span class="skill-chip">Divergent thinking</span>
+      <span class="time-chip">~30 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="advocacy,design-ops" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Draft a "current model only" planning rule for your team: no roadmap item may depend on a capability that cannot be demonstrated today. Write the rule, two exceptions you would allow, and the review step that enforces it. Then test it against your {domain} roadmap for Q1 and note which items it kills. Bring the list, not the rule, to your next planning conversation.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Advocacy</span>
+      <span class="skill-chip">Design ops</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo assuming Amodei's five principles become US law in 2027: frontier models arrive in paced, tested steps with 60&ndash;90 day holds. State what that does to your {domain} product's two biggest AI bets, which competitor benefits most from a slower frontier, and where your differentiation should move if model access stops being a race. Recommend one reallocation of 2027 budget and defend it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+<article class="entry"
+         data-id="2026-12-01-google-search-personal-agent"
+         data-category="industry"
+         data-published="2026-12-01"
+         data-tags="google,search,agents,strategy,discover,open-web">
+  <div class="head">
+    <h6 class="headline">Google's internal Search strategy reportedly plans a personal agent for 2027 that emails, shops and calls businesses on your behalf, tying together Search, Gemini, Chrome, Android, Workspace, Drive and Wallet</h6>
+    <span class="badge industry">Industry</span>
+  </div>
+  <p class="meta"><time datetime="2026-12-01">Published December 1, 2026</time></p>
+  <p class="summary">Business Insider reported, and The Decoder summarised on December 1, that Google Search head Liz Reid shared an internal strategy document describing Search for 2027 and beyond as a personal agent: beyond answering, it would give advice, make plans, send emails, shop and call businesses, while Discover would use AI to suggest content. The document reportedly says early pieces are already rolling out and APIs are being expanded, and that the agent depends on linking Search, Gemini, Chrome, Android, Workspace, Drive and Wallet, drawing on far more personal context with user consent. The tensions named are the open web's funding (publishers would be hit hardest) and whether an agent can match Search's current profitability. Google declined to comment; this is a leaked plan, not a launch, and nothing in it is independently verified.</p>
+  <p class="why"><strong>Why this matters for you:</strong> If the largest consumer entry point becomes an agent that acts rather than a page that links, the {focus} surfaces you design will be reached by Google's agent as often as by a person, and "designed for a human on our site" stops being the only brief. The restaurant-booking backlash from last week was a preview of what happens when that arrives before anyone designed for it.</p>
+  <p class="source"><a href="https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/" target="_blank" rel="noopener">Source &mdash; The Decoder</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">Every {focus} flow you design now has a second user, Google's agent acting for the person, and you have to decide whether that agent gets the same path, a simpler one, or a locked door.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's journey maps start at "user searches" for most {domain} products; if the search step becomes an agent that completes the task without visiting you, the map needs a new first row.</p>
+      <p class="impact-variant" data-variant="strategist">Traffic from Search has been the free top of the funnel for {domain} businesses for twenty years; a Search that acts on the user's behalf turns that funnel into a negotiation with Google's agent over which businesses it calls.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Almost nobody is designing for an agent visitor yet; the ICs who are tend to work on booking, commerce or support flows that have already been hit by agent traffic, and they are mostly adding structured data and rate limits, not redesigning.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads at consumer companies are starting to ask what the product looks like when the first interaction is a phone call or an email from an agent rather than a session, and most do not have a workflow for that conversation yet.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are modelling two futures: one where Google's agent is a channel you optimise for like SEO, and one where it is a gatekeeper you pay, and the leaked document's profitability worry suggests Google has not decided either.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="new-way-of-thinking">New way of thinking</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Designing a site for a person who arrives from search is the frame most product design was built on; designing a service an agent can complete on someone's behalf is a different frame, and this plan says the shift is Google's intent, not a side effect.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams organised around pages and sessions will find their metrics stop describing the business when the session happens inside Google's agent, which is a structural reframe of what the team measures.</p>
+      <p class="impact-variant" data-variant="strategist">If the dominant discovery channel becomes an acting agent, the web's economics change for everyone, and the strategic question in {domain} is no longer visibility but being the option the agent is willing to choose.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">A {focus} task completed by an agent still needs to feel like your product when the person sees the result, which means designing the confirmation, the receipt and the follow-up rather than the path.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team will need an "agent-facing" definition of done alongside the human one: can an agent find, understand and complete this, and what does it see when it fails?</p>
+      <p class="impact-variant" data-variant="strategist">Product strategy in {domain} should now include an explicit position on agent access (welcome it, meter it, or refuse it) because the restaurants that defaulted to refusal last week did so from exhaustion, not strategy.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="systems-thinking,craft" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Pick one {focus} task in your {domain} product that a person would currently start from a Google search. Design it twice on one page: once as the existing human path, once as the path an agent takes on the person's behalf, ending at what the person actually sees afterwards. Mark every point where the agent path is missing an affordance (confirmation, receipt, error, undo) and write a 150-word note on which gaps are design work and which are policy decisions.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Systems thinking</span>
+      <span class="skill-chip">Craft</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="cross-functional,systems-thinking" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Ask your growth or marketing lead one question: what share of {domain} sign-ups or purchases start from Google Search today? Take the number and run a 30-minute session with your team redrawing the main journey map with an "agent completes the task without visiting us" branch at the first step. Produce a one-page list of what the team would need to design, measure and decide for that branch, with an owner for each.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Cross-functional</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,differentiation" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page position memo on agent access to your {domain} product: welcome Google's agent as a channel, meter it, or refuse it. For the option you recommend, state what it costs in traffic, what it costs in control, and what makes your product the one the agent chooses over a competitor's when both are reachable. Name the single metric that would tell you within six months whether you chose wrong.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Differentiation</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="policy">
+    <h5 class="category-label">Policy</h5>
+<article class="entry"
+         data-id="2026-12-01-google-search-training-opt-out"
+         data-category="policy"
+         data-published="2026-11-30"
+         data-tags="google,privacy,consent,ai-training,opt-out,settings">
+  <div class="head">
+    <h6 class="headline">Google backtracks on training AI on your Search history: a standalone opt-out is coming so people can keep their history without feeding generative models, after EFF, the Consumer Federation of America and a law-firm investigation pushed back</h6>
+    <span class="badge policy">Policy</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-30">Published November 30, 2026</time></p>
+  <p class="summary">Since a July 2026 policy change, Google has used people's activity across Search, Maps, Shopping, Flights, Hotels, News and Translate to train its generative models unless they turned off search history entirely, so the only way to refuse training was to lose the history feature. On November 30 Google announced a separate setting that stops future Search activity from being used for generative-AI training while history keeps recording, rolling out globally "over the months ahead" with no firm date. TechCrunch notes the Electronic Frontier Foundation and the Consumer Federation of America had criticised the opt-out burden, and the consumer law firm Migliaccio &amp; Rathod opened an investigation in August into whether user media was used for training without clear consent. Google gave no reason for the reversal and did not respond to TechCrunch's request for comment.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Bundling "use my data for AI training" into a setting people need for something else is a dark pattern, and the largest consumer company just conceded that under pressure. If your {focus} product collects anything that feeds a model, the consent control is now expected to be separable, and a regulator or a journalist will check.</p>
+  <p class="source"><a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/" target="_blank" rel="noopener">Source &mdash; TechCrunch</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">If you own any settings or onboarding screen in a {focus} product, the question "can a person refuse model training without losing a feature they want" is now a design review item with a public precedent.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's consent patterns were probably inherited from a privacy policy, not designed; this is the moment to audit which toggles bundle two unrelated choices and assign someone to unbundle them.</p>
+      <p class="impact-variant" data-variant="strategist">The training-data opt-out is becoming a product-level expectation rather than a legal footnote, and {domain} companies that get there before being forced will have a trust story their competitors cannot copy quickly.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Most ICs do not know whether their product trains on user content, and those who ask usually find the answer lives with legal rather than in any screen they own.</p>
+      <p class="impact-variant" data-variant="design-lead">A handful of leads at consumer companies are running "consent walkthroughs" where the team tries to opt out of AI training in their own product and times how long it takes; the results are usually embarrassing.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are reading this as the first move in a sequence (Meta and Microsoft have similar bundled settings) and are deciding whether to get ahead of it or wait for the same pressure.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Consent design is not new, but the specific skill of making "train on my data" a legible, separable, reversible choice is now a craft requirement for anyone who touches settings in a {focus} product.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams will keep shipping settings screens inside the existing frame; what changes is that bundled AI consent becomes a known defect pattern your reviews catch, like a missing empty state.</p>
+      <p class="impact-variant" data-variant="strategist">This is a norm forming under pressure rather than a structural reframe: expect it to harden into regulation within a couple of years, which makes the design work predictable and worth doing early.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Any {focus} feature that improves with user data now needs a version that works for people who opted out, and designing that degraded path honestly is part of the feature, not an afterthought.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's feature specs should state what data trains what, and whether the opt-out exists, in the same place they state the success metric.</p>
+      <p class="impact-variant" data-variant="strategist">Products in {domain} whose moat is "we learn from everyone's usage" need to model what the moat looks like at a 20% or 40% opt-out rate, because a separable control makes that rate real.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="critique,judgement" data-time="30">
+    <h6 class="action-title">Try this — 30 min</h6>
+    <p class="action-text">Open the settings of your own {domain} product (or the one you use most) and try to opt out of AI training without losing any other feature. Record every step, every piece of copy, and every point where the choice is bundled with something else. Write a 150-word critique naming the single worst bundle and redesign that one toggle as two, with the exact copy for each.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Critique</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~30 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="cross-functional,advocacy" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Ask your legal or privacy counterpart two questions in writing: which user data in our {focus} product trains any model, and which screen lets a person refuse that without losing a feature? Take the answers and run a 20-minute consent walkthrough with your team, timing how long opt-out takes. Write up the time, the worst bundle found, and one proposed fix, and send it to the PM who owns settings.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Cross-functional</span>
+      <span class="skill-chip">Advocacy</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Write a one-paragraph memo recommending whether your {domain} product ships a separable AI-training opt-out now or waits for pressure. Include the estimated opt-out rate, what that does to any feature that learns from usage, the trust story you could tell if you move first, and the reputational cost of being the next TechCrunch headline. End with a clear recommendation and the date by which it would have to ship to count as voluntary.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="jobs-industry">
+    <h5 class="category-label">Jobs &amp; industry</h5>
+<article class="entry"
+         data-id="2026-12-01-atari-homebrew-awards-cancelled"
+         data-category="jobs-industry"
+         data-published="2026-11-29"
+         data-tags="atari,homebrew,ai-generated,craft,judging,community">
+  <div class="head">
+    <h6 class="headline">The Atari Homebrew Awards are cancelled in their ninth year because a flood of AI-coded games, some developers shipping several a week, left organisers with no reliable way to tell human work from machine work</h6>
+    <span class="badge jobs-industry">Jobs &amp; industry</span>
+  </div>
+  <p class="meta"><time datetime="2026-11-29">Published November 29, 2026</time></p>
+  <p class="summary">ZeroPage Homebrew host James Earl O'Brien announced on the AtariAge forums that this year's Atari Homebrew Awards, which would have been the ninth annual edition, are cancelled. He said most entrants now use AI at some level, some were releasing multiple games a week, and public judging would risk false positives and witch hunts; he saw no path forward for the awards, though ZeroPage's streams continue. AtariAge founder Albert Yarusso, now at Atari, said the forum will not exclude AI-related development but will require AI-assisted projects to be tagged and to describe how AI was used; a separate Atari 2600 AI Development forum followed within days, with other platforms planned. Tom's Hardware published the story on November 29; no entry counts were given.</p>
+  <p class="why"><strong>Why this matters for you:</strong> A community that prized craft above all could not build a judging process that survived cheap, abundant, competent output, and chose to stop judging rather than judge badly. That is the exact problem every design critique, portfolio review and hiring loop in {domain} is about to face, and "tag it and separate it" is the first community answer.</p>
+  <p class="source"><a href="https://www.tomshardware.com/video-games/retro-gaming/flood-of-ai-coded-games-cancels-this-years-atari-homebrew-awards-some-developers-were-pumping-out-multiple-games-a-week-and-theres-no-reliable-way-to-separate-human-from-ai" target="_blank" rel="noopener">Source &mdash; Tom's Hardware</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">When volume stops signalling effort, your portfolio and your critique contributions need to show the decisions you made, not the screens you produced, because screens are now the cheap part of {focus} work.</p>
+      <p class="impact-variant" data-variant="design-lead">Your critique rituals assume that what is on the wall took effort proportionate to its polish; that assumption is dead, and the ritual needs a way to ask "what did you decide" rather than "what did you make".</p>
+      <p class="impact-variant" data-variant="strategist">Any process in your {domain} org that ranks creative output (hiring, promotion, design awards, vendor selection) is exposed to the same flood, and the Atari organisers' choice to stop rather than judge badly is one of only three options.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">ICs are quietly splitting into those who disclose AI use in their portfolios and those who do not, and hiring managers report they can no longer tell from the work alone, which is the Atari problem at smaller scale.</p>
+      <p class="impact-variant" data-variant="design-lead">Some leads have moved portfolio reviews to live working sessions where the candidate designs in front of them, which is the only format where process is observable; others have given up on portfolios as a signal entirely.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are noting that the tag-and-separate answer AtariAge chose is also appearing in app stores, stock libraries and design communities, and are deciding whether their own {domain} product needs a disclosure norm before one is imposed.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="new-way-of-thinking">New way of thinking</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Judging work by the artefact was the frame for every design award and portfolio; when artefacts are abundant and indistinguishable, the frame has to move to judgement, intent and taste, which cannot be read off a screenshot.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams that evaluate designers by output will keep hiring people who are good at generating output; the reframe is to evaluate the quality of decisions, and most teams have no instrument for that yet.</p>
+      <p class="impact-variant" data-variant="strategist">A community-run award cancelling itself is a small event, but it is the first clear case of a merit system failing under AI abundance rather than adapting, and the pattern will repeat in larger institutions in {domain}.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Shipping more {focus} variants is no longer evidence of progress; the product thinking shifts to which variant you chose and why, and you should be able to articulate that in one sentence per decision.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's output metrics (screens, prototypes, experiments shipped) are about to inflate without the product getting better, so the lead's job is to replace them with decision-quality measures before leadership notices the inflation.</p>
+      <p class="impact-variant" data-variant="strategist">When anyone can ship several competent products a week, the scarce input in {domain} is knowing which one to ship, and product strategy should be funding that judgement, not more production.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="differentiation,judgement" data-time="30">
+    <h6 class="action-title">Try this — 30 min</h6>
+    <p class="action-text">Take one {focus} piece from your portfolio and rewrite its case study so that it contains no screens at all: only the problem, the three decisions that mattered, what you rejected and why, and what you would judge differently now. Then list three things about that project a generative tool could now produce in an afternoon, and the one thing it still could not. If you cannot name the one thing, that is the finding.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Differentiation</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~30 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,critique" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Rewrite your team's critique format so the presenter opens with the decisions, not the screens: what was the hardest call, what was rejected, what evidence drove it. Run one {domain} crit in the new format this week and write a short note afterwards on what the team could evaluate that it could not before, and what got harder. Decide whether to keep it, with the reason stated.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Critique</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,systems-thinking" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">List every process in your {domain} org that ranks or rewards creative output: hiring loops, promotion packets, design awards, agency selection. For each, write whether it would survive a tenfold increase in competent submissions, and which of the Atari options it would default to (stop judging, judge badly, or tag and separate). Write a one-page memo recommending which one process to redesign first and what "judging decisions instead of artefacts" would mean for it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+</section>
+  </section>
+
   <section class="month-section" data-month="2026-11">
     <h3 class="month">November 2026</h3>
-<section class="day-section" id="today" data-date="2026-11-29">
+<section class="day-section" data-date="2026-11-29">
   <h4 class="day">Sunday, November 29 <span class="day-date">&mdash; today's briefing</span></h4>
   <div class="category-group" data-category="mcp">
     <h5 class="category-label">MCP</h5>
