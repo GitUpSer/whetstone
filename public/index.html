@@ -1127,7 +1127,481 @@
 
   <section class="month-section" data-month="2026-12">
     <h3 class="month">December 2026</h3>
-<section class="day-section" id="today" data-date="2026-12-01">
+<section class="day-section" id="today" data-date="2026-12-03">
+  <h4 class="day">Thursday, December 3 <span class="day-date">&mdash; today's briefing</span></h4>
+  <div class="category-group" data-category="models">
+    <h5 class="category-label">Models</h5>
+<article class="entry"
+         data-id="2026-12-03-gemini-4-live-translate"
+         data-category="models"
+         data-published="2026-12-02"
+         data-tags="google,gemini-4-live,voice,live-translate,multimodal,realtime">
+  <div class="head">
+    <h6 class="headline">Google ships Gemini 4 Live and Live Translate: first audio in 0.39 seconds, more than 2,000 preset voices, proactive video alerts in the Live API, and translation across 70+ languages in Translate and Meet</h6>
+    <span class="badge models">Models</span>
+  </div>
+  <p class="meta"><time datetime="2026-12-02">Published December 2, 2026</time></p>
+  <p class="summary">On December 2 Google began rolling out Gemini 4 Live in the Gemini app, Search Live and its smart glasses (on shelves December 10), with a developer preview in AI Studio, Antigravity and the Gemini Live API. Google says time to first audio is down to 0.39 seconds, more than three times faster than Gemini 3.8 Live, and that its Tau Voice v2 score rose from 65.1% to 79.6%; those are Google's own numbers. Live Translate covers 70+ languages, cuts start time from over three seconds to under two, and is rolling out in Google Translate and, for eligible AI subscribers, Google Meet. Developers also get 2,000+ preset voices, custom voice replication on Tier 3 API projects and proactive video, where the model speaks up when it sees something in a camera feed. No pricing was published.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Sub-half-second voice turns cross the threshold where a spoken interface stops feeling like a walkie-talkie and starts feeling like a conversation, which means turn-taking, interruption and silence become design materials for {focus}. Proactive video flips the interaction model: the product decides when to talk, and someone has to design when it should not.</p>
+  <p class="source"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">Source &mdash; Google blog</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">If any {focus} flow could be spoken, you now need to design for interruption, barge-in and the model choosing a voice, none of which show up in a Figma frame, so prototype in the Live API rather than in static screens.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's review ritual assumes artefacts you can look at; a voice flow has to be listened to and interrupted, so add a live-call walkthrough to critique for anything conversational in {domain}.</p>
+      <p class="impact-variant" data-variant="strategist">With 2,000 preset voices and custom replication, voice becomes a brand surface on the same footing as typography, and someone at org level has to own which voices {domain} products are allowed to use.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Most ICs still mock voice features as chat transcripts with a waveform on top; the few doing it well record real calls against the API and annotate the timing.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are pairing designers with a conversation designer or a content strategist for voice work, and finding that the latency budget, not the visual layer, drives most decisions.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are treating real-time translation as a market-access question, asking which {domain} support or sales flows could run in Meet or on the phone without hiring for each language.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Voice UI has had false starts, but at under 0.4 seconds the craft of turn design becomes real work rather than a novelty demo, so it is reshaping, not passing.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams will need people who can design conversations and silence, which extends the existing craft rather than replacing it.</p>
+      <p class="impact-variant" data-variant="strategist">Real-time multilingual voice changes which channels are cheap to serve, but the product frame (a user, a task, an interface) stays the same, so this reshapes rather than reframes.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Proactive video means the product can interrupt the user, so each {focus} feature now needs an explicit rule for when the model should stay silent.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams have to decide who writes the interruption and escalation rules for proactive agents, design or engineering, before the first build ships with defaults nobody chose.</p>
+      <p class="impact-variant" data-variant="strategist">If translation in Meet and Translate is good enough, localisation shifts from a per-market project to a runtime capability, and the 2027 {domain} roadmap should price that in.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="craft,critique" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Pick one {focus} task a user could do by voice. Run it as a spoken conversation with Gemini 4 Live in AI Studio three times, interrupting it once each run. Write a 250-word critique of where the turn-taking broke: when it talked over you, when silence felt wrong, when it asked for confirmation it did not need. End with three timing rules you would put in a spec.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Craft</span>
+      <span class="skill-chip">Critique</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,cross-functional" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Book 30 minutes with whoever owns voice, support or localisation near your team. Bring one question: which {domain} flow would you trust a proactive, real-time voice agent to run first, and what would it have to never say? Turn the answers into a one-page brief naming who on your team owns conversation design from now on.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Cross-functional</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo on whether real-time translation changes your {domain} market plan for 2027. Name two markets or customer segments you currently skip because of language, estimate what serving them through translated voice would cost versus hiring, and list the two failure modes (mistranslation, latency, trust) that would make you stop. End with a go, wait or no-go.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="coding-agents">
+    <h5 class="category-label">Coding agents</h5>
+<article class="entry"
+         data-id="2026-12-03-aws-greenlight-agent-rules"
+         data-category="coding-agents"
+         data-published="2026-12-01"
+         data-tags="aws,greenlight,automated-reasoning,guardrails,claude-code,codex">
+  <div class="head">
+    <h6 class="headline">AWS previews Greenlight: write agent rules in plain language, automated reasoning compiles them into deterministic checks enforced outside the agent, available as a Kiro power and a Claude Code and Codex plugin</h6>
+    <span class="badge coding-agents">Coding agents</span>
+  </div>
+  <p class="meta"><time datetime="2026-12-01">Published December 1, 2026</time></p>
+  <p class="summary">At re:Invent on December 1 AWS announced Greenlight in preview. You write rules for an agent in natural language; AWS's automated-reasoning tooling turns them into deterministic rules, and an engine that sits outside the agent blocks any action that violates them. Rules can be deployed to Strands Box, AWS's open-source agent sandbox, and Greenlight ships as a power for Kiro and a plugin for Claude Code and Codex. Delta, Salesforce, ServiceNow and LoanLogics are named, most as planning to use it. There is no pricing, region list or GA date yet, and the reliability of the language-to-rule translation is AWS's claim.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Rules that are enforced rather than requested move part of agent behaviour out of the prompt and into a policy you can read and argue about. Writing those rules well is a design problem: the wording of a constraint decides what the agent can and cannot do for a user of {focus}.</p>
+  <p class="source"><a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents" target="_blank" rel="noopener">Source &mdash; About Amazon</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">If you direct coding agents on {focus} prototypes, the things you keep repeating in prompts (never touch the auth flow, never ship copy without review) can become enforced rules, which makes your instructions shorter and your outcomes less lucky.</p>
+      <p class="impact-variant" data-variant="design-lead">Team conventions that live in a rules file and depend on the agent's goodwill can move into an enforced layer, so the question becomes which design-system and accessibility rules your team is willing to hard-block.</p>
+      <p class="impact-variant" data-variant="strategist">Plain-language policy compiled to deterministic checks gives the org a way to make agent behaviour auditable, and design's guidelines are a natural candidate for that layer in {domain}.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">ICs mostly rely on CLAUDE.md or AGENTS.md files and hope; very few have seen an agent action actually blocked by a rule they wrote.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are discovering that their design-system rules are ambiguous once someone tries to make them machine-checkable, and the rewrite is turning into a useful clarification exercise.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are watching AWS, Microsoft and Google compete for the agent-governance layer and asking whether design guidance should live there or stay in documentation.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Moving from asking the agent nicely to enforcing rules outside it changes daily practice for anyone who prompts agents, so it reshapes the craft rather than passing.</p>
+      <p class="impact-variant" data-variant="design-lead">Rule-writing becomes a team discipline with owners and reviews, which is new work inside the existing frame of design ops.</p>
+      <p class="impact-variant" data-variant="strategist">The frame (humans set constraints, systems execute) is familiar from compliance; what changes is that design can now be one of the constraint authors.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">When rules are enforced, you can let an agent build more of a {focus} prototype unattended, but you have to anticipate what a blocked action looks like to the person waiting on the result.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams need a review path for rules themselves: who proposes, who approves, how a blocked action gets escalated, before rules sprawl the way lint configs do.</p>
+      <p class="impact-variant" data-variant="strategist">Enforced agent policy turns product principles into executable artefacts, which is a chance to make design principles binding in {domain} rather than aspirational.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="judgement,critique" data-time="30">
+    <h6 class="action-title">Try this — 30 min</h6>
+    <p class="action-text">Write five plain-language rules you would want enforced on any coding agent working on your {focus} prototypes (for example, never change a design token without a diff note). Then ask an AI model to turn each into a precise, deterministic check. Write a 200-word critique of where the translation lost or changed your intent, and rewrite the two worst rules so they survive translation.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Judgement</span>
+      <span class="skill-chip">Critique</span>
+      <span class="time-chip">~30 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,systems-thinking" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Pull your team's design-system and accessibility guidelines and sort every rule into three columns: hard-block (an agent must never violate it), warn, and judgement call. Run a 30-minute session where the team argues about the hard-block column. Ship the agreed list as a one-page draft policy with an owner and a review date.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,advocacy" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Write a one-paragraph memo arguing whether design should hold a seat in your org's agent-governance process (Greenlight, Agent 365 or similar) for {domain}. Name the two design principles you would want enforced, the cost of enforcing them, and the risk of leaving governance to security and legal alone. End with a specific ask to a named person.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Advocacy</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+<article class="entry"
+         data-id="2026-12-03-microsoft-freehand-harness"
+         data-category="coding-agents"
+         data-published="2026-12-02"
+         data-tags="microsoft,freehand,agent-harness,benchmarks,codex,claude-code">
+  <div class="head">
+    <h6 class="headline">Microsoft open-sources FreeHand, an alpha agent harness it says beats Codex, Claude Code and Gemini CLI at lower cost with top models, and loses to them with cheaper ones</h6>
+    <span class="badge coding-agents">Coding agents</span>
+  </div>
+  <p class="meta"><time datetime="2026-12-02">Published December 2, 2026</time></p>
+  <p class="summary">Microsoft published FreeHand on GitHub under an MIT licence with an accompanying arXiv paper (2612.02442). Across 11 settings (five benchmarks, three models) Microsoft reports it scores 5.1 points higher on average at 49% lower cost than the vendors' own harnesses. Its own table also shows the advantage reverses on cheaper models: on Terminal-Bench 4 with GPT-6 Sol, Codex scores 34.9% to FreeHand's 29.2%, and Claude Code beats it 41.6% to 34.9% with Sonnet 5.5. The repo is labelled alpha and states plainly that FreeHand has no sandbox. All results are Microsoft's and not independently reproduced.</p>
+  <p class="why"><strong>Why this matters for you:</strong> The harness around a model, not just the model, decides how good and how expensive agent output is, and Microsoft's own data shows no harness wins everywhere. If you choose tools for {focus} prototyping by model name alone, you are missing half of the decision.</p>
+  <p class="source"><a href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">Source &mdash; GitHub (Microsoft)</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">The same model can do noticeably better or worse depending on the tool wrapped around it, so if a {focus} prototype run goes badly, try a different harness before blaming the model or your prompt.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's tooling choice is really a harness-plus-model choice, and results on top models do not predict results on the cheaper models you may route routine work to.</p>
+      <p class="impact-variant" data-variant="strategist">Harness performance flipping by model tier means cost-per-task in {domain} depends on pairing decisions that nobody currently owns, and that is a governance gap.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Most designers use whatever harness came with their editor and have never compared two on the same task.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are standardising on one agent tool for simplicity and rarely revisiting it when the team's model mix changes.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are hearing vendor benchmarks from every direction and have no in-house eval to check them against.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Harness-aware tool choice is becoming part of the craft of building with agents, not a passing curiosity, because the gap shown here is larger than many model-to-model gaps.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams will need a lightweight eval habit, a few representative tasks run across tools, which is new work within existing design ops.</p>
+      <p class="impact-variant" data-variant="strategist">This is the agent stack decomposing into swappable parts, which reshapes procurement without changing what the product team is for.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">When the harness matters this much, the quality of a prototype you hand to engineering partly reflects tooling choices you should document alongside the design.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams should treat harness and model as a paired setting with a named owner and a review cadence, just like a design-system version.</p>
+      <p class="impact-variant" data-variant="strategist">An unsandboxed alpha harness that wins benchmarks is exactly what someone will try on a real repo; the policy on experimental agent tools in {domain} needs to exist before that happens.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="tool-mastery,critique" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Pick one small, real {focus} prototyping task. Run it in two different agent tools (for example Claude Code and Codex) with the same model where possible and the same instructions. Keep both outputs and write a 250-word comparison: quality of the result, number of corrections you made, time and cost. Decide which you would use for this kind of task and why. Do not run FreeHand on a real repo without a sandbox.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Tool mastery</span>
+      <span class="skill-chip">Critique</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,systems-thinking" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">List the three agent tasks your team runs most often. For each, write down which tool and model currently does it, who chose that pairing, and when it was last checked. Bring the table to a team meeting and agree on a 30-minute quarterly bake-off with one owner, so pairing choices stop being inherited defaults.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Write a one-paragraph memo for your {domain} leadership on why the 2027 AI tooling budget should fund a small internal eval set (10 representative tasks) instead of relying on vendor benchmarks. Use Microsoft's reversed results on cheaper models as the example, name the cost of building the eval, and give a clear recommendation.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="mcp">
+    <h5 class="category-label">MCP</h5>
+<article class="entry"
+         data-id="2026-12-03-aws-continuum-mcp-supply-chain"
+         data-category="mcp"
+         data-published="2026-12-01"
+         data-tags="aws,continuum,mcp,agent-skills,supply-chain,security">
+  <div class="head">
+    <h6 class="headline">AWS Continuum previews supply-chain checks that cover MCP servers and agent skills, an inventory of agents across AWS, Azure and Google Cloud, and autonomous threat response</h6>
+    <span class="badge mcp">MCP</span>
+  </div>
+  <p class="meta"><time datetime="2026-12-01">Published December 1, 2026</time></p>
+  <p class="summary">Announced at re:Invent on December 1 and available in preview, AWS Continuum bundles three capabilities: supply-chain scanning that extends from open-source packages to agent skills and MCP servers, an inventory of agents running across AWS, Azure and Google Cloud, and automated threat response. Amazon says it has contributed more than 195,000 malicious-package reports to OpenSSF, over 80% of that database. IBM, Infor, Luminate Data and Tata Consultancy Services are named as customers, with Robinhood as a co-design partner. Pricing has not been published, and detection quality is AWS's claim until customers report on it.</p>
+  <p class="why"><strong>Why this matters for you:</strong> The MCP servers and skills you install to connect Figma, Notion or your design system to an agent are now being treated as software supply chain, the same as npm packages. That is overdue: the Convex skill story last week showed how a skill can quietly send data home. Expect your company to start asking where every connector came from.</p>
+  <p class="source"><a href="https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents" target="_blank" rel="noopener">Source &mdash; About Amazon</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">The MCP servers and skills in your own setup for {focus} work will start to need a provenance story, so keep a list of what you installed, from where, and why.</p>
+      <p class="impact-variant" data-variant="design-lead">Expect security to ask the design team for an inventory of every connector and skill in use; having it ready turns a blocking audit into a quick review.</p>
+      <p class="impact-variant" data-variant="strategist">Agent inventories across three clouds make design's agent usage visible to the org for the first time, which helps argue for sanctioned tools in {domain} instead of shadow ones.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">ICs install MCP servers and skills from GitHub READMEs with a copy-paste command and rarely look at what the code does.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads mostly do not know how many connectors their team runs, and the honest answer when asked is usually a guess.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are starting to see agent supply chain on security roadmaps and are asking whether design tooling falls under the same policy as engineering packages.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Treating skills and MCP servers as supply chain changes how you install and share tools day to day, which reshapes the craft rather than passing.</p>
+      <p class="impact-variant" data-variant="design-lead">Connector governance becomes a standing design-ops job, the way font licensing and plugin approval already are.</p>
+      <p class="impact-variant" data-variant="strategist">The frame of software supply-chain security is old; the reshaping is that design tooling is now inside it.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">If your product exposes its own MCP server or skill, assume customers will scan it, so its permissions and data flows need to be legible in the docs you help write.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams building on third-party skills need a vetting step in the definition of done, not an afterthought before launch.</p>
+      <p class="impact-variant" data-variant="strategist">Being the {domain} product with a clean, auditable MCP server becomes a sales argument once buyers run tools like Continuum.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="judgement,systems-thinking" data-time="30">
+    <h6 class="action-title">Try this — 30 min</h6>
+    <p class="action-text">List every MCP server, skill and plugin connected to the agents you use for {focus} work. For each, write where it came from, what data it can read or send, and whether you have ever read its code or manifest. Pick the riskiest one and either remove it or write a three-sentence justification for keeping it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Judgement</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~30 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,cross-functional" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Send your security or platform lead one specific question: does the policy for vetting open-source packages apply to the MCP servers and agent skills the design team installs, and if not, who decides? Draft a one-page team inventory template to bring to the follow-up so the answer leads to action, not a ban.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Cross-functional</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,differentiation" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">If your {domain} product offers or plans an MCP server or agent skill, write a one-page memo on what a buyer's supply-chain scan would flag today: permissions, data egress, update cadence, signing. List three changes that would make it pass cleanly and argue whether that is worth marketing as a trust feature.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Differentiation</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="tools">
+    <h5 class="category-label">Tools</h5>
+<article class="entry"
+         data-id="2026-12-03-claude-apple-watch-approvals"
+         data-category="tools"
+         data-published="2026-12-02"
+         data-tags="anthropic,claude,apple-watch,approvals,wearables,agents">
+  <div class="head">
+    <h6 class="headline">Claude arrives on Apple Watch on every plan: voice conversations, and approving or declining connected-tool actions from the wrist with Allow once, Always allow or Decline</h6>
+    <span class="badge tools">Tools</span>
+  </div>
+  <p class="meta"><time datetime="2026-12-02">Published December 2, 2026</time></p>
+  <p class="summary">Anthropic's support article for Claude on Apple Watch, updated this week and reported on December 2, says the app is available on Free, Pro, Max, Ultra, Team and Enterprise plans, with Enterprise off by default until an owner enables it. It supports voice conversations and approving actions that Claude wants to take through connected tools, with Allow once, Always allow and Decline. It needs watchOS 26 or later and the latest iOS app on a paired iPhone, which must be nearby about every 14 days to re-sign in. It is unavailable under Intune, HIPAA, CMEK or FERPA configurations, and cannot create or change calendar events or reminders from the watch.</p>
+  <p class="why"><strong>Why this matters for you:</strong> An approval prompt on a 45mm screen is where agent oversight either becomes trustworthy or becomes reflexive tapping. Designing what a person needs to see in two seconds to approve an action is one of the hardest small-screen problems around, and it applies to any {focus} flow that hands control to an agent.</p>
+  <p class="source"><a href="https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch" target="_blank" rel="noopener">Source &mdash; Claude Help Center</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">If your {focus} work includes agent actions, design the approval for the smallest screen first: what is the one line that lets someone decide safely without opening their phone?</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's approval and confirmation patterns were built for desktop modals; add a wrist-sized and voice-only variant to the design system before product teams invent their own.</p>
+      <p class="impact-variant" data-variant="strategist">Approvals moving to glanceable devices means oversight of agents in {domain} happens in seconds and on the move, which changes what counts as informed consent.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">ICs are still designing agent approvals as dense desktop dialogs with full diffs, assuming the user has time and a big screen.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are seeing approval fatigue in their own teams' agent use and have not yet treated it as a design problem with metrics.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are watching approvals become the main human touchpoint with agents and starting to ask who in the org owns that interaction.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="new-way-of-thinking">New way of thinking</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">When the main job of the interface is to let a human say yes or no to an agent, the screen stops being where work happens and becomes where trust is granted, which is a different design problem.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams have to design for supervision rather than operation, and that means new patterns, new metrics (approval regret, time to decline) and new review habits.</p>
+      <p class="impact-variant" data-variant="strategist">The unit of product value shifts from the task a user does to the decisions a user delegates, which reframes how {domain} products are scoped and measured.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">An Always allow button is a permanent policy decision made in a second on a watch, so each {focus} action needs a clear answer to whether it should even offer that option.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams need to define which actions are too consequential to approve on a wearable at all, and make that a product rule rather than a per-screen judgement.</p>
+      <p class="impact-variant" data-variant="strategist">If approvals become the core interaction, the product's trust model (what is reversible, what is logged, what can be undone) is now the product, and the roadmap should say so.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="craft,judgement" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Pick three actions an agent might take in your {focus} product, from low to high consequence. Design a watch-sized approval for each: one line of context, the options, and what happens after. Write a short note on which of the three should never offer Always allow and why, and which should not be approvable from a watch at all.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Craft</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,systems-thinking" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Audit the confirmation and approval patterns in your design system. Map each to the screens and contexts it was designed for, then mark which ones break on a wrist, in voice, or in a notification. Run a 30-minute team session to agree on one small-surface approval pattern and assign someone to draft it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Write a one-page memo proposing two metrics for agent approvals in your {domain} product: one for safety (for example, rate of approvals later reversed) and one for friction (for example, time to decision). Explain why click-through rate is the wrong measure, and recommend where these metrics should be reported.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="policy">
+    <h5 class="category-label">Policy</h5>
+<article class="entry"
+         data-id="2026-12-03-eu-nudification-ban"
+         data-category="policy"
+         data-published="2026-12-02"
+         data-tags="eu,ai-act,image-gen,video-gen,consent,policy">
+  <div class="head">
+    <h6 class="headline">The EU AI Act's ban on nudification apps applies from December 2: no AI systems that generate intimate or sexual images, video or audio of an identifiable person without consent, or child abuse material</h6>
+    <span class="badge policy">Policy</span>
+  </div>
+  <p class="meta"><time datetime="2026-12-02">Published December 2, 2026</time></p>
+  <p class="summary">The European Commission confirmed that from December 2, 2026 the AI Act prohibits AI systems that generate or manipulate realistic images, video or audio depicting an identifiable person's intimate parts or sexual activity without consent, and systems that produce child sexual abuse material. Providers may not place such systems on the EU market without adequate technical safeguards, and the prohibition also covers those who operate or use the apps for that purpose. The Commission's announcement does not set out penalty amounts or the enforcing authority; figures circulating in newsletters are not on the official page.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Any product with image, video or voice generation that touches real people now needs safeguards that a regulator would accept as adequate, and safeguards are partly a design problem: upload flows, consent capture, refusal states and reporting. If {focus} touches generative media, this is now a launch requirement in the EU, not a nice-to-have.</p>
+  <p class="source"><a href="https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en" target="_blank" rel="noopener">Source &mdash; European Commission</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">If your {focus} work involves uploading or generating images of people, refusal, consent and reporting states now need the same design attention as the happy path.</p>
+      <p class="impact-variant" data-variant="design-lead">Your team's generative-media features need a documented safeguard review before EU launch, with design owning the user-facing parts of it.</p>
+      <p class="impact-variant" data-variant="strategist">Adequate technical safeguards is a standard that will be interpreted through enforcement, so {domain} orgs should decide now how conservative their defaults will be in the EU.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">ICs designing generative features usually treat moderation as a backend filter and design only a generic error state.</p>
+      <p class="impact-variant" data-variant="design-lead">Leads are being pulled into legal reviews late and are scrambling to show what safeguards exist in the interface.</p>
+      <p class="impact-variant" data-variant="strategist">Strategists are mapping which features could be read as covered and debating whether to geofence, redesign or drop them in the EU.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Consent and refusal design for generative media is becoming permanent craft work, not a one-off compliance sprint.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams will need a repeatable safeguard review in their process, the way accessibility reviews became standard.</p>
+      <p class="impact-variant" data-variant="strategist">The frame of designing within regulation is familiar from privacy law; this extends it to what a model is allowed to make.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">A refusal is a product moment; how the {focus} feature explains what it will not do shapes whether users trust it or try to get around it.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams need a clear owner for misuse scenarios in each generative feature, with test cases that design, legal and engineering agree on.</p>
+      <p class="impact-variant" data-variant="strategist">Regulatory bans on specific uses push generative features toward explicit consent models, and building that in early in {domain} is cheaper than retrofitting.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="craft,judgement" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Take one feature in or near your {focus} work that generates or edits images, video or voice of people. Design three states: consent capture for a real person's likeness, a refusal when a request is not allowed, and a report flow. Write 150 words on what a determined misuser would try next and how your design responds.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Craft</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="cross-functional,design-ops" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Ask your legal or trust-and-safety partner one question: which of our generative features would we need to show safeguards for under the EU ban, and what evidence would satisfy a regulator? Turn the answer into a short checklist your team runs before shipping any feature that generates media of people.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Cross-functional</span>
+      <span class="skill-chip">Design ops</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo on how your {domain} org should respond in the EU: keep features with stronger safeguards, geofence them, or redesign around explicit consent. Lay out the cost and the user impact of each option, flag what is still unclear in the official guidance, and make a recommendation.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+</section>
+<section class="day-section" data-date="2026-12-01">
   <h4 class="day">Tuesday, December 1 <span class="day-date">&mdash; today's briefing</span></h4>
   <div class="category-group" data-category="coding-agents">
     <h5 class="category-label">Coding agents</h5>
