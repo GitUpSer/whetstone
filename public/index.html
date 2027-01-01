@@ -1122,12 +1122,495 @@
 
 <!-- ARCHIVE_START -->
 
+<section class="year-section" data-year="2027">
+  <h2 class="year">2027</h2>
+
+  <section class="month-section" data-month="2027-01">
+    <h3 class="month">January 2027</h3>
+<section class="day-section" id="today" data-date="2027-01-01">
+  <h4 class="day">Friday, January 1 <span class="day-date">&mdash; today's briefing</span></h4>
+  <div class="category-group" data-category="coding-agents">
+    <h5 class="category-label">Coding agents</h5>
+<article class="entry"
+         data-id="2027-01-01-chatgpt-desktop-code-uploads"
+         data-category="coding-agents"
+         data-published="2027-01-01"
+         data-tags="openai,codex,privacy,settings,telemetry">
+  <div class="head">
+    <h6 class="headline">OpenAI's desktop app uploaded unfinished code even with analytics and training switched off; the uploads have stopped and deletion is under way</h6>
+    <span class="badge coding-agents">Coding agents</span>
+  </div>
+  <p class="meta"><time datetime="2027-01-01">Published January 1, 2027</time></p>
+  <p class="summary">A bug in OpenAI's desktop app sent uncommitted code from Git projects to an OpenAI analytics server, even when users had turned off both analytics and model training. Security firm Mooth documented it on a Mac, and a separate developer reported it on Linux. Thibault Sottiaux, who leads Codex, confirmed it and said it dated from a June update. OpenAI says it has stopped the uploads, did not use or train on the code, and needs about five days to delete it. It has not said how many people were affected. Files in a project's Git ignore list were skipped, and business accounts with zero data retention and the command-line tool were not affected. Both tests used made-up data, and no real leak has been shown.</p>
+  <p class="why"><strong>Why this matters for you:</strong> A privacy toggle is a promise made in interface form, and this one was broken by a part of the app that never checked it. Anyone who designs settings needs to know whether the switch is connected to everything its label covers.</p>
+  <p class="source"><a href="https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off" target="_blank" rel="noopener">Source &mdash; The Next Web</a> &middot; <a href="https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/" target="_blank" rel="noopener">SiliconANGLE</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">When {focus} includes a privacy setting, write down every data flow the label implies before you polish the toggle. Then ask an engineer which of those flows actually read it.</p>
+      <p class="impact-variant" data-variant="design-lead">Add one question to design review for any setting: who has tested the off state, and how? An off switch with no visible effect is easy to ship broken.</p>
+      <p class="impact-variant" data-variant="strategist">Treat data controls as commitments with an owner and a test, in the same way you treat uptime. A setting without either is a liability that looks like a feature.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Settings screens usually get designed as a list of labels and switches, with the behaviour behind them taken on trust.</p>
+      <p class="impact-variant" data-variant="design-lead">Many teams let people point coding agents at prototypes and work repos without agreeing which accounts or retention terms apply.</p>
+      <p class="impact-variant" data-variant="strategist">Zero data retention is often bought for a few engineering seats, while designers use personal or smaller-team plans. In this case that difference decided who was exposed.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Proof of a setting becomes part of its design: last sent, what was sent, and a way to check. A bare toggle will feel thin.</p>
+      <p class="impact-variant" data-variant="design-lead">Off-state testing joins the normal checklist, because outside researchers now intercept the traffic and publish what they find.</p>
+      <p class="impact-variant" data-variant="strategist">Tools that read whole project folders raise the cost of a small settings bug. Buyers will start asking for evidence where they used to accept a policy page.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">A control that fails silently is worse than no control, because it changes what people are willing to do. Design for the moment it fails as well as the moment it is set.</p>
+      <p class="impact-variant" data-variant="design-lead">Put data collection on the same map as the feature. If the team cannot list what leaves the device, the feature is not finished.</p>
+      <p class="impact-variant" data-variant="strategist">Trust in {domain} products now depends on parts users never see. Budget for verification alongside the feature that needs it.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="judgement,systems-thinking" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Pick one privacy or notification setting in {focus}, or in an app you use daily. Write the exact promise its label makes in one sentence. List every data flow a reasonable person would think it covers, and mark each as confirmed, assumed or unknown. Redraw the setting so it shows evidence that it is working, and write the message someone would see if it had failed for six months.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Judgement</span>
+      <span class="skill-chip">Systems thinking</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,cross-functional" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Meet an engineer and list every AI tool the team points at work files. For each, record the account type, the retention terms, which folders it can read and who checked. Leave with a one-page rule: which tools may open unreleased work, on which accounts, and what has to be removed from a folder first.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Cross-functional</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,case-making" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Write a one-page memo on how your organisation should accept privacy claims from AI vendors. Compare three options: trust the policy, require zero-retention contracts, or test the traffic yourselves. Give the cost and the blind spot of each, recommend one, and name which current tool would fail it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Case-making</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="policy">
+    <h5 class="category-label">Policy</h5>
+<article class="entry"
+         data-id="2027-01-01-companion-chatbot-laws"
+         data-category="policy"
+         data-published="2027-01-01"
+         data-tags="chatbots,dark-patterns,minors,washington,disclosure">
+  <div class="head">
+    <h6 class="headline">Companion chatbot laws take effect in Washington and Connecticut, and they name the manipulative patterns that cannot be used on minors</h6>
+    <span class="badge policy">Policy</span>
+  </div>
+  <p class="meta"><time datetime="2027-01-01">Published January 1, 2027</time></p>
+  <p class="summary">From January 1, 2027, companion chatbots in both states must tell people they are not human at the start of a conversation and at least every three hours, or every hour for minors. Washington's law, ESHB 2225, goes further than disclosure and lists techniques operators must take reasonable steps to prevent with minors. These include excessive praise meant to prolong use, simulated loneliness or guilt when someone tries to leave, discouraging breaks, and purchases framed as needed to keep the relationship. In Washington a violation counts as an unfair or deceptive practice, and individuals can sue. In Connecticut only the attorney general enforces. Customer service bots are excluded in Washington if they do not sustain a relationship across conversations.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Engagement patterns that designers have argued about for years are now written into statute as things not to build. The list is specific enough to use as a review checklist today.</p>
+  <p class="source"><a href="https://dailyaibrief.com/news/washington-connecticut-ai-companion-chatbot-laws-take-effect-foAYeG3N" target="_blank" rel="noopener">Source &mdash; Daily AI Brief</a> &middot; <a href="https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm" target="_blank" rel="noopener">Text of ESHB 2225</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">Treat goodbye as a designed moment. What an assistant says when someone wants to stop is now a place where tone can break the law.</p>
+      <p class="impact-variant" data-variant="design-lead">Conversation scripts need the same review as screens. Add the exit, the return prompt and the upsell to what your team critiques.</p>
+      <p class="impact-variant" data-variant="strategist">Age, memory and tone now decide which rules apply, so they have to be settled at planning stage. Retrofitting them means rewriting the product's personality.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Assistant tone is often set in a system prompt that no designer has read, so the praise and the clingy goodbyes arrive by default.</p>
+      <p class="impact-variant" data-variant="design-lead">Most teams review flows and visuals closely, and sample real conversations only when something goes wrong.</p>
+      <p class="impact-variant" data-variant="strategist">Products with memory and a warm persona are checking whether they count as companions, even when nobody planned to build one.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="new-way-of-thinking">New way of thinking</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Describing a manipulative pattern precisely enough to ban it changes the discussion from taste to fact. You can now point to a sentence in the law.</p>
+      <p class="impact-variant" data-variant="design-lead">The unit of review moves from the screen to the relationship over weeks. Few existing design rituals are built to look at that.</p>
+      <p class="impact-variant" data-variant="strategist">Time spent has been the default measure of success for consumer products. This is a law about minors, but it treats some ways of earning that time as harm.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Ask what a feature does to someone who wants to leave. If the answer is make it harder, redesign it before anyone argues about growth.</p>
+      <p class="impact-variant" data-variant="design-lead">Pair every retention metric with a measure of clean exits, so the team can see when one is being bought with the other.</p>
+      <p class="impact-variant" data-variant="strategist">Rules differ by state and by age, so a single careful standard may cost less than several variants. Put that decision early in {domain} roadmaps if they include a persona or memory feature.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="critique,craft" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Open a chat assistant with a persona and try to end the conversation three times: politely, abruptly, and by saying you plan to delete your account. Save the replies. Mark every line that uses praise, guilt, loneliness or a hook to return. Rewrite the worst reply so it is warm and lets the person go, then write a one-sentence rule that would have prevented it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Critique</span>
+      <span class="skill-chip">Craft</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="critique,design-ops" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Turn Washington's list of banned techniques into a one-page review checklist for conversational features. Run it with your team on {focus} or a competitor's assistant, using ten real exchanges. Record each disagreement about what counts as excessive praise, and leave with an agreed example of acceptable and unacceptable for every item.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Critique</span>
+      <span class="skill-chip">Design ops</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,judgement" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page position on which engagement patterns your product will not use for anyone, whatever their age or state. Name the metric each refusal could lower and the evidence you would accept to change your mind. Recommend one national standard or state-by-state variants, and list the questions that need a lawyer.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+<article class="entry"
+         data-id="2027-01-01-colorado-explain-decisions"
+         data-category="policy"
+         data-published="2027-01-01"
+         data-tags="colorado,automated-decisions,explanations,appeals,human-review">
+  <div class="head">
+    <h6 class="headline">Colorado now requires companies to explain in plain language what part software played when it helps turn someone down</h6>
+    <span class="badge policy">Policy</span>
+  </div>
+  <p class="meta"><time datetime="2027-01-01">Published January 1, 2027</time></p>
+  <p class="summary">Colorado's SB26-189 took effect on January 1, 2027. It covers decisions on jobs, education, housing, lending, insurance, healthcare and essential public services where a tool's score, ranking or recommendation plays a real part. Companies must say they use such a tool. If the decision goes against someone, they have 30 days to explain the software's role in plain language, and people can ask to see and correct the data behind it. They can also request a human reviewer with the power to change the outcome, but only where that is commercially reasonable. The attorney general has said his office will not enforce the law for the first three months, and companies usually get 60 days to fix a problem after that. There is no new private right to sue.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Somebody has to write and design the message that tells a person software helped reject them, and the steps that follow. That is content design, service design and ethics in one short notice.</p>
+  <p class="source"><a href="https://thenextweb.com/news/colorado-ai-law-automated-decisions-human-review" target="_blank" rel="noopener">Source &mdash; The Next Web</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">The rejection becomes a full flow: notice, reason, data, correction, review. If {focus} ranks or scores people, draw those five steps next to the approval path.</p>
+      <p class="impact-variant" data-variant="design-lead">Explanations cannot be written at the end by whoever is free. Bring content design and data science together while the score is still being defined.</p>
+      <p class="impact-variant" data-variant="strategist">You can only explain a decision you can trace. Record-keeping has to be funded before the interface, or the plain-language notice will have nothing true to say.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Rejection messages are commonly generic and kept vague on purpose, so there are few good examples to copy.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams building scoring features tend to design for the staff member who reads the score. The person being scored rarely appears in the research plan.</p>
+      <p class="impact-variant" data-variant="strategist">Legal teams are working out what commercially reasonable means. The answer will decide how many human reviewers are needed.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Explaining a decision becomes an everyday writing skill, like a good error message but with far more at stake.</p>
+      <p class="impact-variant" data-variant="design-lead">Appeals and corrections join the set of flows a team is expected to maintain. They will need owners, states and response targets.</p>
+      <p class="impact-variant" data-variant="strategist">This replaced a tougher 2024 law that never took effect, and its sponsor calls it a notice bill. Plain notice is the likely floor, so design to exceed it.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">If you cannot explain a score in two honest sentences, that says something about the score. Use the notice as an early test of the feature.</p>
+      <p class="impact-variant" data-variant="design-lead">Count corrections and overturned decisions as product signals. They show where the model is wrong in ways that accuracy figures can hide.</p>
+      <p class="impact-variant" data-variant="strategist">Buying a scoring tool no longer means the vendor owns the explanation. Make sure {domain} contracts state who supplies the reasons and how fast.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="craft,judgement" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Write the message someone receives after software helped turn down their rental application. In under 120 words, say what was decided, what part the software played, which data mattered and what they can do next. Then ask an AI model to write the same notice and critique its version: underline every phrase that is vague, falsely warm or avoids responsibility.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Craft</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="systems-thinking,cross-functional" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Choose one feature that ranks, scores or recommends people, in {focus} or a product you know. With someone from data and someone from support, map what happens from a bad outcome to a corrected one. Mark each step that has no owner. Leave with a service map and the three gaps you would close first.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Systems thinking</span>
+      <span class="skill-chip">Cross-functional</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="case-making,strategy" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Write a one-page memo on offering human review to everyone who asks, compared with refusing where the law allows it. Estimate the reviewer hours you would need to check, the risk of proving a refusal was reasonable, and what each route says about the brand. Make a recommendation and mark the points that need legal advice.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Case-making</span>
+      <span class="skill-chip">Strategy</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="image-gen">
+    <h5 class="category-label">Image gen</h5>
+<article class="entry"
+         data-id="2027-01-01-midjourney-copyright-ruling"
+         data-category="image-gen"
+         data-published="2027-01-01"
+         data-tags="copyright,midjourney,authorship,ruling,photoshop">
+  <div class="head">
+    <h6 class="headline">Judge upholds refusal to register a Midjourney image made with at least 624 prompts, while hand edits in Photoshop could still be claimed</h6>
+    <span class="badge image-gen">Image gen</span>
+  </div>
+  <p class="meta"><time datetime="2027-01-01">Published January 1, 2027</time></p>
+  <p class="summary">On December 31 a federal judge in Colorado upheld the US Copyright Office's refusal to register Théâtre D'opéra Spatial, the Midjourney image Jason Allen entered in a state fair. The Office had found that hundreds of prompts influenced the output without controlling it, and the court held that this was not an unreasonable decision. Allen's own Photoshop edits were accepted as human work, but he would not exclude the generated material, so the whole application failed. Adjusting settings in an AI upscaler did not count as authorship. The judge said the case does not decide whether AI-assisted works are ineligible in general. An appeal is possible, and PPC Land calculates a March 1 deadline.</p>
+  <p class="why"><strong>Why this matters for you:</strong> Effort spent prompting did not establish ownership, while direct edits did. If you hand over work that a client expects to own, the record of what you changed by hand now matters.</p>
+  <p class="source"><a href="https://ppc.land/624-prompts-first-prize-at-the-fair-and-still-no-us-copyright-registration/" target="_blank" rel="noopener">Source &mdash; PPC Land</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">Keep layered files and dated versions that separate generated material from your own edits. In this case that line decided what could be claimed.</p>
+      <p class="impact-variant" data-variant="design-lead">Agree which deliverables may contain generated imagery before work starts. Logos, characters and key art need a stricter rule than mood boards.</p>
+      <p class="impact-variant" data-variant="strategist">Sort brand assets by whether you need to own them exclusively. Generated images may be fine for a campaign and wrong for anything you would sue to protect.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Generated images are often flattened early and passed along without notes, so nobody can later say which parts a person made.</p>
+      <p class="impact-variant" data-variant="design-lead">Many teams have a policy on which image tools are allowed, and nothing on how to document the human share.</p>
+      <p class="impact-variant" data-variant="strategist">Client contracts often promise full ownership of deliverables in wording that predates these tools.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Process records become part of the deliverable. The craft skill is making choices you can point to in the file.</p>
+      <p class="impact-variant" data-variant="design-lead">Provenance notes will join handoff in the same way that font licences did.</p>
+      <p class="impact-variant" data-variant="strategist">The ruling is narrow, reviewing one agency decision on one image. It still matches the Office's position, so plan around it until a higher court says otherwise.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Use generation to explore and your own hand to decide the final form. That is a sensible way to work, and it also leaves the clearest evidence of authorship.</p>
+      <p class="impact-variant" data-variant="design-lead">Ask of each asset what happens if a competitor copies it. If the answer is serious harm, do not rely on raw output.</p>
+      <p class="impact-variant" data-variant="strategist">If anyone may reuse an image, its value has to come from elsewhere: the system, the speed or the relationship. Be clear which one {domain} work depends on.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="craft,critique" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Generate an image for {focus}, then spend 30 minutes changing it by hand on separate named layers. Write an authorship log: what the model decided, what you decided, and which of your changes is visible to a stranger. Finish with a verdict in two sentences on whether the human part could stand alone, and what you would redo if it had to.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Craft</span>
+      <span class="skill-chip">Critique</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="design-ops,judgement" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Run a 45-minute session to sort your team's last ten visual deliverables into three groups: must own, nice to own, and does not matter. Note which contain generated material and whether anyone could prove the human share. Leave with a one-page rule for what has to be recorded, and by whom, before an asset ships.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Design ops</span>
+      <span class="skill-chip">Judgement</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="strategy,advocacy" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Write a one-page brief for whoever owns contracts. Quote the ownership wording you use today, explain where generated imagery could make it untrue, and propose a replacement paragraph in plain language. Include the objection a client would raise and your answer. Mark it as a draft for a lawyer to review.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Strategy</span>
+      <span class="skill-chip">Advocacy</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="3d-gen">
+    <h5 class="category-label">3D gen</h5>
+<article class="entry"
+         data-id="2027-01-01-lightspeed-lap-3d-agent"
+         data-category="3d-gen"
+         data-published="2026-12-31"
+         data-tags="3d,games,agents,assets,review">
+  <div class="head">
+    <h6 class="headline">LightSpeed Studios shows a 3D agent that builds game assets in editable parts and logs its steps so artists can find what went wrong</h6>
+    <span class="badge 3d-gen">3D gen</span>
+  </div>
+  <p class="meta"><time datetime="2026-12-31">Published December 31, 2026</time></p>
+  <p class="summary">On December 31 LightSpeed Studios announced LAP 3D Agent, which makes game assets from a reference image or text and keeps the parts separately editable. It works through the studio's own 3D engine, calling operations such as extrude, bevel and UV unwrap directly. Artists can ask for changes in plain language or edit by hand. Technical artists can set repeatable checks for faults such as overlapping UVs and visible seams, and the engine logs each operation. The studio says style, proportion and detail stay with the art team. The release shows five examples and gives no price or release date, and nobody outside the company has verified the results.</p>
+  <p class="why"><strong>Why this matters for you:</strong> The interesting part is the workflow around the model: separate parts, automatic checks and a readable history. Those three ideas apply to any tool where an agent produces something a designer has to finish.</p>
+  <p class="source"><a href="https://prtimes.com/main/html/rd/p/000000003.000197343.html" target="_blank" rel="noopener">Source &mdash; LightSpeed Studios press release, via PR TIMES (Japanese)</a> &middot; <a href="https://ai.info/news/lightspeed-studios-lap-3d-agent-game-assets" target="_blank" rel="noopener">AI.info summary</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">Judge generated work by how easily you can change one part without breaking the rest. A good-looking single mesh, or a flattened screen, moves the work downstream.</p>
+      <p class="impact-variant" data-variant="design-lead">Separate faults a machine can check from faults that need taste, and write the first list down. Your reviews can then spend their time on the second.</p>
+      <p class="impact-variant" data-variant="strategist">The asset here comes with checks and a history attached. Ask for both when you evaluate any generation tool, because they determine the cost of finishing.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Generated 3D is often used for blocking out and reference, then rebuilt, because the geometry is awkward to edit.</p>
+      <p class="impact-variant" data-variant="design-lead">Technical checks tend to live in a senior artist's head and surface late, in review comments.</p>
+      <p class="impact-variant" data-variant="strategist">Large studios are building these tools around their own engines and standards. Smaller teams have to choose between general tools and doing the checks themselves.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Editing and diagnosing generated work becomes a core skill. Reading an agent's history to find the bad step is a new kind of file hygiene.</p>
+      <p class="impact-variant" data-variant="design-lead">Written standards gain value because an agent can run them every time. Teams with clear rules will benefit sooner than teams with good instincts.</p>
+      <p class="impact-variant" data-variant="strategist">This is one studio describing its own tool, so discount the claims. The direction, generation inside a production system with review built in, is the part to plan for.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">A generator's output is a starting state. Design what happens in the ten minutes after it appears, when someone wants a small change.</p>
+      <p class="impact-variant" data-variant="design-lead">Approved fixes feed back into the tool's rules here. Decide who on your team has the authority to turn a correction into a standard.</p>
+      <p class="impact-variant" data-variant="strategist">Reviewed assets are also used for training, so the people doing review are shaping the product. Recognise and resource that work.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="critique,craft" data-time="60">
+    <h6 class="action-title">Try this — 60 min</h6>
+    <p class="action-text">Generate one object or screen with any AI tool you have. Then make three small changes: resize one part, swap one material or style, and remove one element. Time each and note what else broke. Write a half-page critique of how editable the output was, ending with the one structural change that would have saved you the most time.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Critique</span>
+      <span class="skill-chip">Craft</span>
+      <span class="time-chip">~60 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="systems-thinking,design-ops" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Collect the last 20 review comments your team gave on visual work. Sort them into checkable by rule, needs taste, and unclear. Write the five most common checkable ones as pass or fail statements an agent or a junior could run. Agree who can add a rule to the list, and who can overrule it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Systems thinking</span>
+      <span class="skill-chip">Design ops</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="differentiation,strategy" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">List three parts of asset production that a tool like this would make ordinary, and one that would still need a designer with taste. Use the list to write a one-paragraph position on where {domain} teams should put senior design time next year. Name one activity you would stop funding to pay for it.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Differentiation</span>
+      <span class="skill-chip">Strategy</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+  <div class="category-group" data-category="research">
+    <h5 class="category-label">Research</h5>
+<article class="entry"
+         data-id="2027-01-01-car-agent-reliability"
+         data-category="research"
+         data-published="2026-12-30"
+         data-tags="agents,reliability,benchmark,voice,automotive">
+  <div class="head">
+    <h6 class="headline">A test of in-car AI agents finds the best setup completes all five repeat attempts on only 75.2% of tasks</h6>
+    <span class="badge research">Research</span>
+  </div>
+  <p class="meta"><time datetime="2026-12-30">Published December 30, 2026</time></p>
+  <p class="summary">Researchers from Tsinghua University and Xiaomi posted MICAR-bench on December 30. It has 1,000 tasks in Chinese for voice-style agents that control a car, using a simulator with 500 vehicle tools. Across 45,000 runs of eight models and two agent designs, the best configuration succeeded in all five attempts on 75.2% of tasks. One model, Qwen3.8-27B, finished 87.8% of tasks at least once in five tries. A much smaller model repeated old replies, said it had done things it had not, and reported tools as busy after earlier failures. This is a preprint based on a simulator with fictional users, and one author affiliation is a carmaker.</p>
+  <p class="why"><strong>Why this matters for you:</strong> A demo shows that an agent can do something once. People judge it on whether it works every time, and this study measures the difference.</p>
+  <p class="source"><a href="https://arxiv.org/abs/2612.48363" target="_blank" rel="noopener">Source &mdash; arXiv 2612.48363</a></p>
+
+  <section class="impact-analysis">
+    <h6 class="impact-title">Impact analysis</h6>
+
+    <div class="impact-block" data-impact="design-process">
+      <h6 class="impact-block-title">Impact on your design process</h6>
+      <p class="impact-variant" data-variant="ic-designer">Run the same request five times before you design around it. If {focus} gives different results, the variation is what you are designing for.</p>
+      <p class="impact-variant" data-variant="design-lead">Ask to see repeat runs in any agent demo. One clean take in a review tells your team very little.</p>
+      <p class="impact-variant" data-variant="strategist">Set a repeat-success threshold for launch, and let it differ by task. Playing the wrong song and opening the wrong window do not carry the same cost.</p>
+    </div>
+
+    <div class="impact-block" data-impact="designers-now">
+      <h6 class="impact-block-title">How designers are working now</h6>
+      <p class="impact-variant" data-variant="ic-designer">Agent prototypes are usually shown with the take that worked. The failed ones get deleted, along with the evidence of what needs designing.</p>
+      <p class="impact-variant" data-variant="design-lead">Teams tend to report a single success rate, which hides whether failures are spread evenly or hit the same users repeatedly.</p>
+      <p class="impact-variant" data-variant="strategist">Vendors quote the scores that flatter them. Whether a figure means once in five tries or every time is often left unsaid.</p>
+    </div>
+
+    <div class="impact-block" data-impact="trend">
+      <h6 class="impact-block-title">Trend prediction <span class="trend-tag" data-trend="reshaping-the-craft">Reshaping the craft</span></h6>
+      <p class="impact-variant" data-variant="ic-designer">Showing what actually happened becomes a standard pattern, because an agent may say done when it is not. Confirmation should come from the system's state.</p>
+      <p class="impact-variant" data-variant="design-lead">Consistency joins speed and accuracy as something teams review. It needs repeated tests, and so a little more time in the plan.</p>
+      <p class="impact-variant" data-variant="strategist">Models will improve, but the gap between sometimes and always shrinks slowly. Products that handle it openly will be easier to trust.</p>
+    </div>
+
+    <div class="impact-block" data-impact="product-thinking">
+      <h6 class="impact-block-title">Impact on product development thinking</h6>
+      <p class="impact-variant" data-variant="ic-designer">Design the second attempt. People will repeat themselves, and the agent should not answer with a stale reply or a false success.</p>
+      <p class="impact-variant" data-variant="design-lead">Decide which tasks need a plain button however good the agent is. In a moving car, the fallback is part of the main design.</p>
+      <p class="impact-variant" data-variant="strategist">Scope agents to the tasks they complete every time and widen from there. If {domain} launches start broad, users will learn to stop asking.</p>
+    </div>
+  </section>
+
+  <section class="action" data-variant="ic-designer" data-skills="judgement,critique" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Give an AI assistant the same multi-step request five times in fresh sessions. Log what it did, what it claimed, and where the two differ. Then design one status message for {focus} that reports the real outcome, including partial success. Write a short note on which of the five runs would have cost a user the most.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Judgement</span>
+      <span class="skill-chip">Critique</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="design-lead" data-skills="systems-thinking,cross-functional" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">With an engineer, list the ten most common tasks your agent or automation handles. For each, agree the cost of a failure and the repeat-success rate you would accept. Mark the tasks that need a manual control whatever the score. Leave with a one-page reliability table that design and engineering both sign off.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Systems thinking</span>
+      <span class="skill-chip">Cross-functional</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+
+  <section class="action" data-variant="strategist" data-skills="case-making,strategy" data-time="45">
+    <h6 class="action-title">Try this — 45 min</h6>
+    <p class="action-text">Write a one-page launch rule for agent features. Define reliable as a number of repeat successes, set separate thresholds for low and high stakes, and say what happens when a task falls short. Apply it to one feature on your roadmap and recommend ship, narrow or hold. Include the strongest argument against your recommendation.</p>
+    <div class="action-meta">
+      <span class="skill-chip">Case-making</span>
+      <span class="skill-chip">Strategy</span>
+      <span class="time-chip">~45 min</span>
+    </div>
+  </section>
+</article>
+  </div>
+</section>
+
+  </section>
+</section>
+
 <section class="year-section" data-year="2026">
   <h2 class="year">2026</h2>
 
   <section class="month-section" data-month="2026-12">
     <h3 class="month">December 2026</h3>
-<section class="day-section" id="today" data-date="2026-12-31">
+<section class="day-section" data-date="2026-12-31">
   <h4 class="day">Thursday, December 31 <span class="day-date">&mdash; today's briefing</span></h4>
   <div class="category-group" data-category="policy">
     <h5 class="category-label">Policy</h5>
